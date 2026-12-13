@@ -1,0 +1,1420 @@
+{
+  "schema_version": "1.0",
+  "license": "CC0-1.0",
+  "source": "https://portverdict.com/tools/rom-sha1-checker/",
+  "policy": "Canonical public checksum constants cross-checked against upstream source files (supportedHashes.json, Extract.cpp, config.yml) and No-Intro public records. Zero copyrighted game data.",
+  "updated_iso": "2026-12-13",
+  "count": 88,
+  "hashes": [
+    {
+      "sha1": "ad69c91157f6705e8ab06c79fe08aad47bb57ba7",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC 1.0 (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [
+        "Zelda64Recomp (OoT unreleased as of Dec 2026)"
+      ],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "d3ecb253776cd847a5aa63d859d8c89a2f37b364",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC 1.1 (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "41b3bdc48d98c48529219919015a1af22f5057c2",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC 1.2 (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "b82710ba2bd3b4c6ee8aa1a7e9acf787dfc72e9b",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC GC (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "8b5d13aac69bfbf989861cfdc50b1d840945fc1d",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC MQ (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot-mq.o2r · Master Quest)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "328a1f1beba30ce5e178f031662019eb32c5f3b5",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL 1.0 (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "cfbb98d392e4a9d39da8285d10cbef3974c2f012",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL 1.1 (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "0227d7c0074f2d0ac935631990da8ec5914597b4",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL GameCube",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "f46239439f59a2a594ef83cf68ef65043b1bffe2",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL Master Quest",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot-mq.o2r · Master Quest)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "c892bbda3993e66bd0d56a10ecd30b1ee612210f",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC 1.0 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "dbfc81f655187dc6fefd93fa6798face770d579d",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC 1.1 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "fa5f5942b27480d60243c2d52c0e93e26b9e6b86",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC 1.2 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "0769c84615422d60f16925cd859593cdfa597f84",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC GC (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "2ce2d1a9f0534c9cd9fa04ea5317b80da21e5e73",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC GC (JP Collector's Edition)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "dd14e143c4275861fe93ea79d0c02e36ae8c6c2f",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC MQ (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot-mq.o2r · Master Quest)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "cee6bc3c2a634b41728f2af8da54d9bf8cc14099",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL GC (Debug)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 56623104,
+      "size_label": "54 MiB (56,623,104 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot.o2r · 54/64 MiB Debug)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "079b855b943d6ad8bd1eb026c0ed169ecbdac7da",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL MQ (Debug · Dump 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 56623104,
+      "size_label": "54 MiB (56,623,104 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot-mq.o2r · 54 MiB MQ Debug)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "50bebedad9e0f10746a52b07239e47fa6c284d03",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL MQ (Debug · Dump 2)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 67108864,
+      "size_label": "64 MiB (67,108,864 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot-mq.o2r · MQ Debug)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "cfecfdc58d650e71a200c81f033de4e6d617a9f6",
+      "game": "Zelda: Ocarina of Time",
+      "region": "PAL MQ (Debug · 64 MiB Overdump)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 67108864,
+      "size_label": "64 MiB (67,108,864 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ship of Harkinian v9.3.2 (oot-mq.o2r · auto-trimmed to 54 MiB since v9.3.1)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "70537a3144c8813b115252c40065c117cb139dcd",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC-U (Beta)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Ship of Harkinian (prototype beta layout unsupported)"
+      ],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "1015d0f3af34b89149bfd773580bbc66466af54e",
+      "game": "Zelda: Ocarina of Time",
+      "region": "iQue China Simplified (v4)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 29868032,
+      "size_label": "28.5 MiB (29,868,032 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Ship of Harkinian (29.8 MiB iQue dump rejected by Extract.cpp)"
+      ],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "8668469647423735cc05f55a479c9d3135fbf838",
+      "game": "Zelda: Ocarina of Time",
+      "region": "iQue China Traditional (Proto)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 29868032,
+      "size_label": "28.5 MiB (29,868,032 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Ship of Harkinian (iQue Traditional dump unsupported)"
+      ],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "86ff85565e0e4f78d56f50e73df51ba29d36738a",
+      "game": "Zelda: Ocarina of Time",
+      "region": "NTSC-U (LodgeNet)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Ship of Harkinian (LodgeNet hotel variant unsupported)"
+      ],
+      "source_note": "HarbourMasters/Shipwright supportedHashes.json + No-Intro"
+    },
+    {
+      "sha1": "d6133ace5afaa0882cf214cf88daba39e266c078",
+      "game": "Zelda: Majora's Mask",
+      "region": "NTSC-U 1.0 (US N64)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Zelda 64: Recompiled v1.2.2",
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "rejected_by": [],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "9743aa026e9269b339eb0e3044cd5830a440c1fd",
+      "game": "Zelda: Majora's Mask",
+      "region": "NTSC-U GameCube Collector's",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "partial",
+      "accepted_by": [
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2 (strictly US N64 1.0 only)"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "c04599cdafee1c84a7af9a71df68f139179ada84",
+      "game": "Zelda: Majora's Mask",
+      "region": "PAL 1.0 (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2 (US N64 1.0 only)",
+        "2 Ship 2 Harkinian v5.0.1 (US N64/GC only)"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "bb4e4757d10727c7584c59c1f2e5f44196e9c293",
+      "game": "Zelda: Majora's Mask",
+      "region": "PAL 1.1 (EU Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2",
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "a849a65e56d57d4dd98b550524150f898df90a9f",
+      "game": "Zelda: Majora's Mask",
+      "region": "PAL GameCube (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2",
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "5fb2301aacbf85278af30dca3e4194ad48599e36",
+      "game": "Zelda: Majora's Mask",
+      "region": "NTSC-J 1.0 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2",
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "41fdb879ab422ec158b4eafea69087f255ea8589",
+      "game": "Zelda: Majora's Mask",
+      "region": "NTSC-J 1.1 (JP Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2",
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "1438fd501e3e5b25461770af88c02ab1e41d3a7e",
+      "game": "Zelda: Majora's Mask",
+      "region": "NTSC-J GameCube (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Zelda 64: Recompiled v1.2.2",
+        "2 Ship 2 Harkinian v5.0.1"
+      ],
+      "source_note": "2ship2harkinian supportedHashes.json + Zelda64Recomp"
+    },
+    {
+      "sha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce",
+      "game": "Super Mario 64",
+      "region": "NTSC-U (US 1.0)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Ghostship 3.0.0 (Alpha)",
+        "sm64coopdx v1.5.1",
+        "SM64 Plus",
+        "Render96ex",
+        "sm64ex (VERSION=us)"
+      ],
+      "rejected_by": [],
+      "source_note": "Ghostship config.yml + sm64coopdx + n64decomp/sm64"
+    },
+    {
+      "sha1": "8a20a5c83d6ceb0f0506cfc9fa20d8f438cafe51",
+      "game": "Super Mario 64",
+      "region": "NTSC-J (JP 1.0)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "partial",
+      "accepted_by": [
+        "Ghostship 3.0.0 (Alpha)",
+        "sm64ex (source VERSION=jp)"
+      ],
+      "rejected_by": [
+        "sm64coopdx (US-only in rom_checker.cpp)",
+        "SM64 Plus Launcher (targets US)"
+      ],
+      "source_note": "Ghostship config.yml + sm64coopdx + n64decomp/sm64"
+    },
+    {
+      "sha1": "4ac5721683d0e0b6bbb561b58a71740845dceea9",
+      "game": "Super Mario 64",
+      "region": "PAL (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "partial",
+      "accepted_by": [
+        "sm64ex (source VERSION=eu only)"
+      ],
+      "rejected_by": [
+        "Ghostship (US/JP only)",
+        "sm64coopdx (US only)",
+        "SM64 Plus Launcher"
+      ],
+      "source_note": "Ghostship config.yml + sm64coopdx + n64decomp/sm64"
+    },
+    {
+      "sha1": "3f319ae697533a255a1003d09202379d78d5a2e0",
+      "game": "Super Mario 64",
+      "region": "NTSC-J Shindou",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "partial",
+      "accepted_by": [
+        "sm64ex (source VERSION=sh only)"
+      ],
+      "rejected_by": [
+        "Ghostship",
+        "sm64coopdx",
+        "SM64 Plus"
+      ],
+      "source_note": "Ghostship config.yml + sm64coopdx + n64decomp/sm64"
+    },
+    {
+      "sha1": "2e1db2780985a1f068077dc0444b685f39cd90ec",
+      "game": "Super Mario 64",
+      "region": "iQue China (v4)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8060928,
+      "size_label": "7.7 MiB (8,060,928 B)",
+      "status": "rejected",
+      "accepted_by": [
+        "n64decomp/sm64 (matching decomp VERSION=cn only)"
+      ],
+      "rejected_by": [
+        "Ghostship",
+        "sm64coopdx",
+        "SM64 Plus",
+        "Render96ex"
+      ],
+      "source_note": "Ghostship config.yml + sm64coopdx + n64decomp/sm64"
+    },
+    {
+      "sha1": "09f0d105f476b00efa5303a3ebc42e60a7753b7a",
+      "game": "Star Fox 64",
+      "region": "NTSC-U 1.1 (Rev A)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "HarbourMasters Starship v2.0.0",
+        "Starfox 64: Recompiled v1.0.3"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Starship + Starfox64Recomp"
+    },
+    {
+      "sha1": "d8b1088520f7c5f81433292a9258c1184afa1457",
+      "game": "Star Fox 64",
+      "region": "NTSC-U 1.0 (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "partial",
+      "accepted_by": [
+        "HarbourMasters Starship v2.0.0"
+      ],
+      "rejected_by": [
+        "Starfox 64: Recompiled v1.0.3 (strictly requires US 1.1 Rev A)"
+      ],
+      "source_note": "HarbourMasters/Starship + Starfox64Recomp"
+    },
+    {
+      "sha1": "9bd71afbecf4d0a43146e4e7a893395e19bf3220",
+      "game": "Star Fox 64",
+      "region": "NTSC-J 1.0 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "partial",
+      "accepted_by": [
+        "Starship v2.0.0 (optional JP voice mod sf64jp.o2r ONLY; US base ROM still required)"
+      ],
+      "rejected_by": [
+        "Starship base O2R (requires US 1.0 or US 1.1)",
+        "Starfox 64: Recompiled v1.0.3"
+      ],
+      "source_note": "HarbourMasters/Starship + Starfox64Recomp"
+    },
+    {
+      "sha1": "05b307b8804f992af1a1e2fbafbd588501fdf799",
+      "game": "Star Fox 64",
+      "region": "PAL 1.0 (Lylat Wars EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "partial",
+      "accepted_by": [
+        "Starship v2.0.0 (optional EU voice mod sf64eu.o2r ONLY; US base ROM still required)"
+      ],
+      "rejected_by": [
+        "Starship base O2R (requires US 1.0 or US 1.1)",
+        "Starfox 64: Recompiled v1.0.3"
+      ],
+      "source_note": "HarbourMasters/Starship + Starfox64Recomp"
+    },
+    {
+      "sha1": "1fe1632098865f639e22c11b9a81ee8f29c75d7a",
+      "game": "Banjo-Kazooie",
+      "region": "NTSC-U 1.0 (Rev 0)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Banjo: Recompiled v1.0.2",
+        "HarbourMasters Lighthouse 1.2.2"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/Lighthouse + BanjoRecomp"
+    },
+    {
+      "sha1": "ded6ee166e740ad1bc810fd678a84b48e245ab80",
+      "game": "Banjo-Kazooie",
+      "region": "NTSC-U 1.1 (Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "partial",
+      "accepted_by": [
+        "HarbourMasters Lighthouse 1.2.2"
+      ],
+      "rejected_by": [
+        "Banjo: Recompiled v1.0.2 (strictly requires US 1.0 Rev 0)"
+      ],
+      "source_note": "HarbourMasters/Lighthouse + BanjoRecomp"
+    },
+    {
+      "sha1": "bb359a75941df74bf7290212c89fbc6e2c5601fe",
+      "game": "Banjo-Kazooie",
+      "region": "PAL (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "partial",
+      "accepted_by": [
+        "HarbourMasters Lighthouse 1.2.2"
+      ],
+      "rejected_by": [
+        "Banjo: Recompiled v1.0.2 (US 1.0 only)"
+      ],
+      "source_note": "HarbourMasters/Lighthouse + BanjoRecomp"
+    },
+    {
+      "sha1": "90726d7e7cd5bf6cdfd38f45c9acbf4d45bd9fd8",
+      "game": "Banjo-Kazooie",
+      "region": "NTSC-J (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "partial",
+      "accepted_by": [
+        "HarbourMasters Lighthouse 1.2.2"
+      ],
+      "rejected_by": [
+        "Banjo: Recompiled v1.0.2 (US 1.0 only)"
+      ],
+      "source_note": "HarbourMasters/Lighthouse + BanjoRecomp"
+    },
+    {
+      "sha1": "579c48e211ae952530ffc8738709f078d5dd215e",
+      "game": "Mario Kart 64",
+      "region": "NTSC-U (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "SpaghettiKart 1.0.0 (Alpha)",
+        "MarioKart 64: Recompiled v0.9.2"
+      ],
+      "rejected_by": [],
+      "source_note": "SpaghettiKart + MarioKart64Recomp + n64decomp/mk64"
+    },
+    {
+      "sha1": "a729039453210b84f17019dda3f248d5888f7690",
+      "game": "Mario Kart 64",
+      "region": "PAL 1.0 (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "rejected",
+      "accepted_by": [
+        "n64decomp/mk64 (decomp source only)"
+      ],
+      "rejected_by": [
+        "SpaghettiKart 1.0.0 (US only)",
+        "MarioKart 64: Recompiled v0.9.2 (US only)"
+      ],
+      "source_note": "SpaghettiKart + MarioKart64Recomp + n64decomp/mk64"
+    },
+    {
+      "sha1": "f6b5f519dd57ea59e9f013cc64816e9d273b2329",
+      "game": "Mario Kart 64",
+      "region": "PAL 1.1 (EU Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "rejected",
+      "accepted_by": [
+        "n64decomp/mk64 (decomp source only)"
+      ],
+      "rejected_by": [
+        "SpaghettiKart 1.0.0 (US only)",
+        "MarioKart 64: Recompiled v0.9.2 (US only)"
+      ],
+      "source_note": "SpaghettiKart + MarioKart64Recomp + n64decomp/mk64"
+    },
+    {
+      "sha1": "afeeec65b9a03f0cb8ec92f9ba7a9f0122e8bd0e",
+      "game": "Mario Kart 64",
+      "region": "NTSC-J 1.0 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "SpaghettiKart 1.0.0 (US only)",
+        "MarioKart 64: Recompiled v0.9.2 (US only)"
+      ],
+      "source_note": "SpaghettiKart + MarioKart64Recomp + n64decomp/mk64"
+    },
+    {
+      "sha1": "af8788ac4d1a57260eae9c53ffe851fcf2a3319b",
+      "game": "Perfect Dark",
+      "region": "NTSC-Final (US V1.1 / Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "perfect_dark PC Port (recommended · pd.ntsc-final.z64)"
+      ],
+      "rejected_by": [],
+      "source_note": "perfect_dark PC Port + No-Intro"
+    },
+    {
+      "sha1": "60dfe17923c03875b499b3cd3200f05cb538b7ad",
+      "game": "Perfect Dark",
+      "region": "NTSC 1.0 (US V1.0)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "partial",
+      "accepted_by": [
+        "perfect_dark PC Port (technically supported; US V1.1 recommended)"
+      ],
+      "rejected_by": [],
+      "source_note": "perfect_dark PC Port + No-Intro"
+    },
+    {
+      "sha1": "a663d3f4eee0b198471132db92e9639a9edd1985",
+      "game": "Perfect Dark",
+      "region": "PAL Final (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "partial",
+      "accepted_by": [
+        "perfect_dark PC Port (requires separate PAL build · pd.pal-final.z64)"
+      ],
+      "rejected_by": [
+        "Default NTSC executable"
+      ],
+      "source_note": "perfect_dark PC Port + No-Intro"
+    },
+    {
+      "sha1": "99bcaaa4841b09c845e1094006df8f637862f02e",
+      "game": "Perfect Dark",
+      "region": "NTSC-J Final (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "partial",
+      "accepted_by": [
+        "perfect_dark PC Port (requires separate JPN build · pd.jpn-final.z64)"
+      ],
+      "rejected_by": [
+        "Default NTSC executable"
+      ],
+      "source_note": "perfect_dark PC Port + No-Intro"
+    },
+    {
+      "sha1": "3837f44cda784b466c9a2d99df70d77c322b97a0",
+      "game": "Paper Mario",
+      "region": "NTSC-U (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 41943040,
+      "size_label": "40 MiB (41,943,040 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "HarbourMasters PaperBoat 1.0.3",
+        "pmret/papermario (decomp)"
+      ],
+      "rejected_by": [],
+      "source_note": "HarbourMasters/PaperBoat + pmret/papermario"
+    },
+    {
+      "sha1": "b9cca3ff260b9ff427d981626b82f96de73586d3",
+      "game": "Paper Mario",
+      "region": "NTSC-J (Mario Story JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 41943040,
+      "size_label": "40 MiB (41,943,040 B)",
+      "status": "rejected",
+      "accepted_by": [
+        "pmret/papermario (decomp source only)"
+      ],
+      "rejected_by": [
+        "HarbourMasters PaperBoat 1.0.3 (US only)"
+      ],
+      "source_note": "HarbourMasters/PaperBoat + pmret/papermario"
+    },
+    {
+      "sha1": "1273275142b79f7443f55bd35679a19670adfe3a",
+      "game": "Paper Mario",
+      "region": "PAL (EU · En,Fr,De,Es)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 50331648,
+      "size_label": "48 MiB (50,331,648 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "HarbourMasters PaperBoat 1.0.3 (US only)"
+      ],
+      "source_note": "HarbourMasters/PaperBoat + pmret/papermario"
+    },
+    {
+      "sha1": "5c724685085eba796537573dd6f84aaddedc8582",
+      "game": "Paper Mario",
+      "region": "iQue China (v4)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 41943040,
+      "size_label": "40 MiB (41,943,040 B)",
+      "status": "rejected",
+      "accepted_by": [
+        "pmret/papermario (decomp source only)"
+      ],
+      "rejected_by": [
+        "HarbourMasters PaperBoat 1.0.3 (US only)"
+      ],
+      "source_note": "HarbourMasters/PaperBoat + pmret/papermario"
+    },
+    {
+      "sha1": "5f658e88ffa9de23cba6986a8fd3d3a90d7b4340",
+      "game": "F-Zero X",
+      "region": "NTSC-U Rev 0 (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Zorkats/G-Diffuser v1.2.3 (primary supported ROM)"
+      ],
+      "rejected_by": [],
+      "source_note": "Zorkats/G-Diffuser + No-Intro"
+    },
+    {
+      "sha1": "a418b0151521b76691fa03f8658c8b567c69498b",
+      "game": "F-Zero X",
+      "region": "NTSC-J Rev 0 (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "partial",
+      "accepted_by": [
+        "Zorkats/G-Diffuser (experimental JP extraction profile)"
+      ],
+      "rejected_by": [],
+      "source_note": "Zorkats/G-Diffuser + No-Intro"
+    },
+    {
+      "sha1": "af9038bcb543a2b4faaab876dbdab4663859e092",
+      "game": "F-Zero X",
+      "region": "PAL Rev 0 (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "partial",
+      "accepted_by": [
+        "Zorkats/G-Diffuser (experimental PAL extraction profile)"
+      ],
+      "rejected_by": [],
+      "source_note": "Zorkats/G-Diffuser + No-Intro"
+    },
+    {
+      "sha1": "abe01e4aeb033b6c0836819f549c791b26cfde83",
+      "game": "GoldenEye 007",
+      "region": "NTSC-U (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "goldeneye-pc-port v0.7.0 (strict ⁠.z64)",
+        "Project Midas 1.0.2b (auto-swap)",
+        "GoldenEye64Recomp v1.0.0 (auto-swap)",
+        "n64decomp/007 (100% decomp)"
+      ],
+      "rejected_by": [],
+      "source_note": "n64decomp/007 + goldeneye-pc-port + Project-Midas + GoldenEye64Recomp"
+    },
+    {
+      "sha1": "167c3c433dec1f1eb921736f7d53fac8cb45ee31",
+      "game": "GoldenEye 007",
+      "region": "PAL (EU)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "partial",
+      "accepted_by": [
+        "goldeneye-pc-port v0.7.0 (experimental PAL ⁠.z64)",
+        "n64decomp/007 (100% decomp)"
+      ],
+      "rejected_by": [
+        "Project Midas 1.0.2b (US only)",
+        "GoldenEye64Recomp v1.0.0 (US only)"
+      ],
+      "source_note": "n64decomp/007 + goldeneye-pc-port (PAL experimental)"
+    },
+    {
+      "sha1": "2a5dade32f7fad6c73c659d2026994632c1b3174",
+      "game": "GoldenEye 007",
+      "region": "NTSC-J (JP)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "partial",
+      "accepted_by": [
+        "goldeneye-pc-port v0.7.0 (experimental JP ⁠.z64)",
+        "n64decomp/007 (100% decomp)"
+      ],
+      "rejected_by": [
+        "Project Midas 1.0.2b (US only)",
+        "GoldenEye64Recomp v1.0.0 (US only)"
+      ],
+      "source_note": "n64decomp/007 + goldeneye-pc-port (JP experimental)"
+    },
+    {
+      "sha1": "0cb115d8716dbbc2922fda38e533b9fe63bb9670",
+      "game": "Diddy Kong Racing",
+      "region": "NTSC-U 1.0 (v77)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Diddy Kong Racing Decomp (default US v77)"
+      ],
+      "rejected_by": [],
+      "source_note": "DavidSM64/Diddy-Kong-Racing + No-Intro"
+    },
+    {
+      "sha1": "6d96743d46f8c0cd0edb0ec5600b003c89b93755",
+      "game": "Diddy Kong Racing",
+      "region": "NTSC-U 1.1 (v80)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Diddy Kong Racing Decomp (REGION=us VERSION=v80)"
+      ],
+      "rejected_by": [],
+      "source_note": "DavidSM64/Diddy-Kong-Racing + No-Intro"
+    },
+    {
+      "sha1": "dd5d64dd140cb7aa28404fa35abdcaba33c29260",
+      "game": "Diddy Kong Racing",
+      "region": "PAL 1.0 (v77)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Diddy Kong Racing Decomp (REGION=pal VERSION=v77)"
+      ],
+      "rejected_by": [],
+      "source_note": "DavidSM64/Diddy-Kong-Racing + No-Intro"
+    },
+    {
+      "sha1": "b7f628073237b3d211d40406aa0884ff8fdd70d5",
+      "game": "Diddy Kong Racing",
+      "region": "PAL 1.1 (v80)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Diddy Kong Racing Decomp (REGION=pal VERSION=v80)"
+      ],
+      "rejected_by": [],
+      "source_note": "DavidSM64/Diddy-Kong-Racing + No-Intro"
+    },
+    {
+      "sha1": "23ba3d302025153d111416e751027cef11213a19",
+      "game": "Diddy Kong Racing",
+      "region": "NTSC-J 1.0 (v79)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Diddy Kong Racing Decomp (REGION=jpn VERSION=v79)"
+      ],
+      "rejected_by": [],
+      "source_note": "DavidSM64/Diddy-Kong-Racing + No-Intro"
+    },
+    {
+      "sha1": "cf806ff2603640a748fca5026ded28802f1f4a50",
+      "game": "Donkey Kong 64",
+      "region": "NTSC-U (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "DK64: Rekongpiled v1.0.3"
+      ],
+      "rejected_by": [],
+      "source_note": "Rainchus/Donkey-Kong-64-Recompiled + No-Intro"
+    },
+    {
+      "sha1": "4cbadd3c4e0729dec46af64ad018050eada4f47a",
+      "game": "Conker's Bad Fur Day",
+      "region": "NTSC-U (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 67108864,
+      "size_label": "64 MiB (67,108,864 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "CBFD: Recompiled V0.1.7"
+      ],
+      "rejected_by": [],
+      "source_note": "sciaschi/CBFD-Recompiled + No-Intro"
+    },
+    {
+      "sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+      "game": "Mystical Ninja Starring Goemon",
+      "region": "NTSC-U (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 16777216,
+      "size_label": "16 MiB (16,777,216 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Goemon 64: Recompiled v0.2.0-dev"
+      ],
+      "rejected_by": [],
+      "source_note": "klorfmorf/Goemon64Recomp + No-Intro"
+    },
+    {
+      "sha1": "483f7161aea39de8b45c9fbc70a2c3883c4dea8c",
+      "game": "Blast Corps",
+      "region": "NTSC-U 1.1 (US Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Blast Corps: Recompiled 1.1.1"
+      ],
+      "rejected_by": [],
+      "source_note": "SlaveOfIDO/blastcorps-recomp + No-Intro"
+    },
+    {
+      "sha1": "eb9b273431970a6124319a8fd125f0b2cacd8966",
+      "game": "Extreme-G",
+      "region": "NTSC-U 1.0 (US)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Extreme-G: Recompiled v1.0.0"
+      ],
+      "rejected_by": [],
+      "source_note": "sonicdcer/ExtremeGRecomp + No-Intro"
+    },
+    {
+      "sha1": "6d4f10a8b10e10dbe624cb23cf03b88bb8252973",
+      "game": "Zelda: A Link to the Past",
+      "region": "NTSC-U (USA · Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 1048576,
+      "size_label": "1 MiB (1,048,576 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "snesrev/zelda3 (base required ROM)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "7c073a222569b9b8e8ca5fcb5dfec3b5e31da895",
+      "game": "Zelda: A Link to the Past",
+      "region": "PAL (Europe · Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 1048576,
+      "size_label": "1 MiB (1,048,576 B)",
+      "status": "partial",
+      "accepted_by": [
+        "snesrev/zelda3 (multilanguage dialogue pack; US base ROM also required)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "2e62494967fb0afdf5da1635607f9641df7c6559",
+      "game": "Zelda: A Link to the Past",
+      "region": "PAL (Germany · Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 1048576,
+      "size_label": "1 MiB (1,048,576 B)",
+      "status": "partial",
+      "accepted_by": [
+        "snesrev/zelda3 (German dialogue pack; US base ROM also required)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "229364a1b92a05167cd38609b1aa98f7041987cc",
+      "game": "Zelda: A Link to the Past",
+      "region": "PAL (France · Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 1048576,
+      "size_label": "1 MiB (1,048,576 B)",
+      "status": "partial",
+      "accepted_by": [
+        "snesrev/zelda3 (French dialogue pack; US base ROM also required)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "c1c6c7f76fff936c534ff11f87a54162fc0aa100",
+      "game": "Zelda: A Link to the Past",
+      "region": "NTSC (Canada Fr · Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 1048576,
+      "size_label": "1 MiB (1,048,576 B)",
+      "status": "partial",
+      "accepted_by": [
+        "snesrev/zelda3 (Canadian French dialogue pack; US base ROM also required)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "6b47bb75d16514b6a476aa0c73a683a2a4c18765",
+      "game": "Super Mario World",
+      "region": "NTSC-U (USA · Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 524288,
+      "size_label": "512 KiB (524,288 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "snesrev/smw (unheadered smw.sfc required)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "da957f0d63d14cb441d215462904c4fa8519c613",
+      "game": "Super Metroid",
+      "region": "Japan, USA (Headerless ⁠.sfc)",
+      "platform": "SNES",
+      "format": ".sfc",
+      "bytes": 3145728,
+      "size_label": "3 MiB (3,145,728 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "snesrev/sm (sm.smc / unheadered ⁠.sfc)"
+      ],
+      "rejected_by": [],
+      "source_note": "snesrev (zelda3 / smw / sm) + No-Intro"
+    },
+    {
+      "sha1": "2111d39265a317414d359e35a7d971c4dfa5f9e1",
+      "game": "Paper Mario",
+      "region": "PAL (EU 64 MiB · pmret Full Dump)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 67108864,
+      "size_label": "64 MiB (67,108,864 B)",
+      "status": "rejected",
+      "accepted_by": [
+        "pmret/papermario (PAL 100% matching decomp source)"
+      ],
+      "rejected_by": [
+        "HarbourMasters PaperBoat 1.0.3 (US only)"
+      ],
+      "source_note": "pmret/papermario ver/pal/checksum.sha1 (64 MiB mirrored cart dump)"
+    },
+    {
+      "sha1": "9f439457585146a4e1da7e1dd9104f7f94381688",
+      "game": "Mario Kart 64",
+      "region": "NTSC-J 1.1 (JP Rev 1)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "SpaghettiKart 1.0.0 (US only)",
+        "MarioKart 64: Recompiled v0.9.2 (US only)"
+      ],
+      "source_note": "No-Intro N64 DAT (NKTJ Rev 1)"
+    },
+    {
+      "sha1": "84accdc54ffaecee312ce6945bfe722ed97e654c",
+      "game": "GoldenEye 007",
+      "region": "USA, Europe (Switch Online)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "goldeneye-pc-port v0.7.0 (retail cart dump required)",
+        "Project Midas 1.0.2b (retail US cart only)",
+        "GoldenEye64Recomp v1.0.0 (retail US cart only)"
+      ],
+      "source_note": "No-Intro N64 DAT (Switch Online modified image)"
+    },
+    {
+      "sha1": "a5f4fbf0ed959edd61762940a20c042e6a02a070",
+      "game": "GoldenEye 007",
+      "region": "Japan (Switch Online)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 12582912,
+      "size_label": "12 MiB (12,582,912 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "goldeneye-pc-port v0.7.0 (retail cart dump required)",
+        "Project Midas 1.0.2b (retail US cart only)",
+        "GoldenEye64Recomp v1.0.0 (retail US cart only)"
+      ],
+      "source_note": "No-Intro N64 DAT (Switch Online JP modified image)"
+    },
+    {
+      "sha1": "185a6ef7ba1adb243278062c81a7d4e119bda58c",
+      "game": "Blast Corps",
+      "region": "NTSC-U 1.0 (US Rev 0)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Blast Corps: Recompiled 1.1.1 (strictly requires US Rev 1 / v1.1)"
+      ],
+      "source_note": "SlaveOfIDO/blastcorps README + No-Intro"
+    },
+    {
+      "sha1": "460212600f8b9f0da95219c4c7330f2e626d9a7e",
+      "game": "Blast Corps",
+      "region": "PAL (Europe En,De)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Blast Corps: Recompiled 1.1.1 (US Rev 1 only)"
+      ],
+      "source_note": "SlaveOfIDO/blastcorps README + No-Intro"
+    },
+    {
+      "sha1": "b147fdbeb661c89107c440b00dc4810508f58636",
+      "game": "Blast Corps (Blastdozer)",
+      "region": "NTSC-J (Japan)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 8388608,
+      "size_label": "8 MiB (8,388,608 B)",
+      "status": "rejected",
+      "accepted_by": [],
+      "rejected_by": [
+        "Blast Corps: Recompiled 1.1.1 (US Rev 1 only)"
+      ],
+      "source_note": "SlaveOfIDO/blastcorps README + No-Intro"
+    },
+    {
+      "sha1": "af1a89e12b638b8d82cc4c085c8e01d4cba03fb3",
+      "game": "Banjo-Tooie",
+      "region": "NTSC-U 1.0 (USA)",
+      "platform": "N64",
+      "format": ".z64",
+      "bytes": 33554432,
+      "size_label": "32 MiB (33,554,432 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Banjo-Tooie: Scurvy Dog Port v0.1.0-alpha.5 (Community Alpha)",
+        "Vidanox/BanjoTooieRecompiled v1.0.1 (Community)",
+        "Locme/Banjo-ReTooie 0.9 (Community Pre)",
+        "Tooie Recompiled v1.2.0 (Android)"
+      ],
+      "rejected_by": [
+        "BanjoRecomp/BanjoRecomp (Banjo-Kazooie only; no official Tooie port yet)"
+      ],
+      "source_note": "Mr-Wiseguy/banjo-tooie + Scurvy Dog SHA-256 9ec37fba... + No-Intro"
+    },
+    {
+      "sha1": "b711a909cce238ca4af3e517a2edca306228efa5",
+      "game": "Sonic 3 & Knuckles",
+      "region": "World / Steam Classics (Sonic_Knuckles_wSonic3.bin)",
+      "platform": "Genesis / Steam",
+      "format": ".bin",
+      "bytes": 4194304,
+      "size_label": "4 MiB (4,194,304 B)",
+      "status": "accepted",
+      "accepted_by": [
+        "Sonic 3 A.I.R. v26.03.28.0-stable (Sonic_Knuckles_wSonic3.bin)"
+      ],
+      "rejected_by": [
+        "Standalone Sonic 3 (2 MiB) or Sonic & Knuckles (2 MiB) without lock-on"
+      ],
+      "source_note": "Eukaryot/sonic3air ConfigurationImpl.cpp (0x400000 / 0x344983ffcfeff8cb) + Steam Classics"
+    }
+  ]
+}

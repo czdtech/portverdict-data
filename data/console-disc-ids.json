@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "license": "CC0-1.0",
+  "source": "https://portverdict.com/tools/console-disc-id-checker/",
+  "policy": "Public retail optical disc Game IDs & Xbox 360 Title IDs for offline header verification. Zero disc images, zero keys.",
+  "updated_iso": "2026-12-13",
+  "count": 48,
+  "disc_ids": [
+    {
+      "disc_id": "GZ2E01",
+      "game": "Zelda: Twilight Princess",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "Magic C2 33 9F 3D @ 0x1C; native GC saves (.gci)",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "GZ2P01",
+      "game": "Zelda: Twilight Princess",
+      "console": "GameCube",
+      "region": "Europe (PAL)",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "PAL GameCube disc supported natively",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "GZ2J01",
+      "game": "Zelda: Twilight Princess",
+      "console": "GameCube",
+      "region": "Japan (NTSC-J)",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "Japanese GameCube disc supported natively",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "DZDE01",
+      "game": "Zelda: Twilight Princess (Kiosk Demo)",
+      "console": "GameCube",
+      "region": "USA Demo",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "Listed in Dusklight supported disc IDs",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "GZLE01",
+      "game": "Zelda: The Wind Waker",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "BlueWake",
+      "status": "Early Port (v0.14.0)",
+      "notes": "GC decomp port; HD Wii U uses ZeldaWWHDRecomp",
+      "verdict_url": "https://portverdict.com/wind-waker-pc-port/"
+    },
+    {
+      "disc_id": "RZDE01",
+      "game": "Zelda: Twilight Princess (Wii)",
+      "console": "Wii",
+      "region": "USA (NTSC-U)",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "Magic 5D 1C 9E A3 @ 0x18 (RVZ header @ 0x58)",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "RZDP01",
+      "game": "Zelda: Twilight Princess (Wii)",
+      "console": "Wii",
+      "region": "Europe (PAL)",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "PAL Wii disc supported by Dusklight",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "RZDJ01",
+      "game": "Zelda: Twilight Princess (Wii)",
+      "console": "Wii",
+      "region": "Japan (NTSC-J)",
+      "port_name": "Dusklight",
+      "status": "Accepted (.iso / .rvz)",
+      "notes": "Japanese Wii disc supported by Dusklight",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "RZDK01",
+      "game": "Zelda: Twilight Princess (Wii Korea)",
+      "console": "Wii",
+      "region": "Korea (NTSC-K)",
+      "port_name": "Dusklight",
+      "status": "Unsupported by Dusklight",
+      "notes": "Korean Wii edition explicitly excluded by Dusklight",
+      "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
+    },
+    {
+      "disc_id": "SCUS-97124",
+      "game": "Jak and Daxter: The Precursor Legacy",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "OpenGOAL",
+      "status": "Complete (Stable)",
+      "notes": "Black Label & Greatest Hits; zero PS2 BIOS needed",
+      "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
+    },
+    {
+      "disc_id": "SCES-50361",
+      "game": "Jak and Daxter: The Precursor Legacy",
+      "console": "PS2",
+      "region": "Europe (PAL)",
+      "port_name": "OpenGOAL",
+      "status": "Complete (Stable)",
+      "notes": "All retail PS2 DVD regions verified in extractor_util.cpp",
+      "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
+    },
+    {
+      "disc_id": "SCPS-15021",
+      "game": "Jak and Daxter: The Precursor Legacy",
+      "console": "PS2",
+      "region": "Japan (NTSC-J)",
+      "port_name": "OpenGOAL",
+      "status": "Complete (Stable)",
+      "notes": "Retail PS2 Japanese DVD supported natively",
+      "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
+    },
+    {
+      "disc_id": "SCUS-97265",
+      "game": "Jak II",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "OpenGOAL",
+      "status": "Playable (Mature Beta)",
+      "notes": "Also supports PAL SCES-51608 & JP SCPS-15057",
+      "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
+    },
+    {
+      "disc_id": "SCUS-97330",
+      "game": "Jak 3",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "OpenGOAL",
+      "status": "Playable (Public Beta)",
+      "notes": "Q1 2026 public beta; also SCUS-97516 & PAL SCES-52460",
+      "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
+    },
+    {
+      "disc_id": "SCUS-97113",
+      "game": "ICO",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "ico-pc",
+      "status": "Active Prebuilt",
+      "notes": "7 regional PS2 discs supported (Win/Linux/Mac/Mobile)",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SCES-50760",
+      "game": "ICO",
+      "console": "PS2",
+      "region": "Europe (PAL)",
+      "port_name": "ico-pc",
+      "status": "Active Prebuilt",
+      "notes": "PAL PS2 edition supported by nathanialf/ico-pc",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SCUS-97199",
+      "game": "Ratchet & Clank",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "OpenRAC / rac1-native",
+      "status": "Active Prebuilt",
+      "notes": "Supported by OpenRAC launcher & rac1-native Vulkan port",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SCUS-97198",
+      "game": "Sly Cooper and the Thievius Raccoonus",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "ProjectCane",
+      "status": "Active Prebuilt",
+      "notes": "Matching PS2 decomp native PC port (Win/Linux)",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SCUS-97399",
+      "game": "God of War (2005)",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "gow-native-pc",
+      "status": "PS2Recomp Beta",
+      "notes": "Requires NTSC-U SCUS-97399 retail PS2 ISO",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SCUS-97472",
+      "game": "Shadow of the Colossus",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "ShadowOfTheColossusPC",
+      "status": "Active Prebuilt",
+      "notes": "Also supports PAL SCES-53326 (Win/Linux/Android)",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SLUS-20314",
+      "game": "TimeSplitters 2",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "TimeSplitters 2: Crystal Cut",
+      "status": "Active Prebuilt",
+      "notes": "Also supports PAL SLES-50877; 4P online co-op",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "SCUS-97101",
+      "game": "Twisted Metal: Black",
+      "console": "PS2",
+      "region": "USA (NTSC-U)",
+      "port_name": "TMB_Recomp",
+      "status": "PS2Recomp Beta",
+      "notes": "Requires NTSC-U SCUS-97101 retail PS2 ISO",
+      "verdict_url": "https://portverdict.com/ps2-recompiled/"
+    },
+    {
+      "disc_id": "454108E6",
+      "game": "Skate 3",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "skate3recomp",
+      "status": "Active Prebuilt",
+      "notes": "Requires retail disc + mandatory Title Update 3 (TU3)",
+      "verdict_url": "https://portverdict.com/skate-3-pc-port/"
+    },
+    {
+      "disc_id": "53450812",
+      "game": "Sonic Unleashed",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "Unleashed Recompiled",
+      "status": "Active Prebuilt",
+      "notes": "US/EU only (JP unsupported); requires TU_19KA20I* + opt. 6 DLCs",
+      "verdict_url": "https://portverdict.com/sonic-unleashed-pc-port/"
+    },
+    {
+      "disc_id": "4D5307DF",
+      "game": "Blue Dragon",
+      "console": "Xbox 360",
+      "region": "Worldwide (3-Disc)",
+      "port_name": "re:Blue",
+      "status": "Active Prebuilt",
+      "notes": "All 3 Global US/EU DVDs merged (bd_disc_1–3.xml); JP/Asia pending",
+      "verdict_url": "https://portverdict.com/blue-dragon-pc-port/"
+    },
+    {
+      "disc_id": "4D53082D",
+      "game": "Gears of War 2",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "gears-of-war-2-pc-port",
+      "status": "Active Prebuilt",
+      "notes": "ReXGlue static recompilation (Win/Linux)",
+      "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
+    },
+    {
+      "disc_id": "544307D5",
+      "game": "Ninja Gaiden II",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "ng2recomp",
+      "status": "Active Prebuilt",
+      "notes": "ReXGlue static recompilation (Win/Linux)",
+      "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
+    },
+    {
+      "disc_id": "41560817",
+      "game": "Call of Duty: Modern Warfare 2",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "mw2-recompiled",
+      "status": "Active Prebuilt",
+      "notes": "Requires retail X360 v1.0.557 assets",
+      "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
+    },
+    {
+      "disc_id": "GMSE01",
+      "game": "Super Mario Sunshine",
+      "console": "GameCube",
+      "region": "USA (NTSC-U Rev 0)",
+      "port_name": "SMS PC Port / SMS Launcher",
+      "status": "Accepted ( ⁠.iso / ⁠.gcm / ⁠.ciso)",
+      "notes": "Strict Rev 0 requirement; convert ⁠.rvz / ⁠.wia / ⁠.gcz to ⁠.iso first",
+      "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
+    },
+    {
+      "disc_id": "GMSP01",
+      "game": "Super Mario Sunshine",
+      "console": "GameCube",
+      "region": "Europe (PAL Rev 0)",
+      "port_name": "SMS PC Port (Unsupported) / zeranemesis fork",
+      "status": "Rejected by sms-pc-port (PAL fork only)",
+      "notes": "sms-pc-port rejects PAL discs, but SMS Launcher imports GMSP01 Dolphin ⁠.gci saves",
+      "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
+    },
+    {
+      "disc_id": "GMSJ01",
+      "game": "Super Mario Sunshine",
+      "console": "GameCube",
+      "region": "Japan (NTSC-J Rev 0)",
+      "port_name": "SMS PC Port (Unsupported) / doldecomp/sms",
+      "status": "Rejected by sms-pc-port (Decomp only)",
+      "notes": "Primary target of official doldecomp/sms (54.46%); not supported by sms-pc-port",
+      "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
+    },
+    {
+      "disc_id": "GMSE04",
+      "game": "Super Mario Eclipse (Mod Disc)",
+      "console": "GameCube",
+      "region": "USA Mod ID",
+      "port_name": "SMS PC Port / SMS Launcher",
+      "status": "Accepted Mod Target",
+      "notes": "Supported side-by-side in SMS Launcher with dedicated GMSE04 save prefix",
+      "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
+    },
+    {
+      "disc_id": "GAFE01",
+      "game": "Animal Crossing",
+      "console": "GameCube",
+      "region": "USA (NTSC-U Rev 0)",
+      "port_name": "Nookery v1.0.0",
+      "status": "Accepted ( ⁠.iso / ⁠.rvz / ⁠.ciso / ⁠.gcm)",
+      "notes": "Built on 100% matched ACreTeam/ac-decomp",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GALE01",
+      "game": "Super Smash Bros. Melee",
+      "console": "GameCube",
+      "region": "USA (NTSC-U v1.02)",
+      "port_name": "melee-pc v0.4.2 / doldecomp/melee",
+      "status": "Accepted (v1.02 Redump SHA-1)",
+      "notes": "100% matched main.dol SHA-1 08e0bf20134dfcb260699671004527b2d6bb1a45",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GLME01",
+      "game": "Luigi's Mansion",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Luigi's Mansion Recompiled v1.1.7",
+      "status": "Accepted ( ⁠.iso / ⁠.rvz)",
+      "notes": "Pair with PAL GLMP01 to unlock European Hidden Mansion mode",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GLMP01",
+      "game": "Luigi's Mansion",
+      "console": "GameCube",
+      "region": "Europe (PAL)",
+      "port_name": "Luigi's Mansion Recompiled v1.1.7",
+      "status": "Accepted ( ⁠.iso / ⁠.rvz)",
+      "notes": "Unlocks European Hidden Mansion & boss changes alongside GLME01",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GSWE64",
+      "game": "Star Wars: Rogue Leader",
+      "console": "GameCube",
+      "region": "USA (NTSC-U Rev 0)",
+      "port_name": "Red Two v1.5.4",
+      "status": "Accepted ( ⁠.rvz / ⁠.iso / ⁠.gcm / ⁠.ciso / ⁠.wia)",
+      "notes": "Also supports PAL GSWP64/GSWF64/GSWD64/GSWI64/GSWS64 & JPN GSWJ13",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GGSEA4",
+      "game": "Metal Gear Solid: The Twin Snakes",
+      "console": "GameCube",
+      "region": "USA (NTSC-U Disc 1 & 2)",
+      "port_name": "Twin Snakes Recomp v1.1.3",
+      "status": "Accepted ( ⁠.rvz / ⁠.iso / ⁠.wia / ⁠.gcz)",
+      "notes": "Requires both Disc 1 and Disc 2; also supports PAL GGSPA4 (50 Hz) & JPN GGSJA4",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "G8ME01",
+      "game": "Paper Mario: The Thousand-Year Door",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Paper Cut v0.6.0",
+      "status": "Accepted ( ⁠.iso / ⁠.gcm / ⁠.rvz)",
+      "notes": "Also accepts PAL G8MP01 and JPN G8MJ01",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GEDE01",
+      "game": "Eternal Darkness: Sanity's Requiem",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Eternal Darkness Recomp v0.9.6",
+      "status": "Accepted (GC disc image)",
+      "notes": "Also accepts PAL GEDP01",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GRSEAF",
+      "game": "SoulCalibur II",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Ring Out v2.0.3",
+      "status": "Accepted (USA GC required)",
+      "notes": "Optionally accepts PS2 & Xbox discs for Heihachi/Spawn guest fighters",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GC6E01",
+      "game": "Pokémon Colosseum",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Orre Launcher (Beta)",
+      "status": "Beta Accepted",
+      "notes": "Local-build native PC launcher by chasem-dev; pairs with XD GXXE01",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "GXXE01",
+      "game": "Pokémon XD: Gale of Darkness",
+      "console": "GameCube",
+      "region": "USA (NTSC-U)",
+      "port_name": "Orre Launcher (Beta)",
+      "status": "Beta Accepted",
+      "notes": "Supported alongside Colosseum in chasem-dev/orre-launcher",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "RMCP01",
+      "game": "Mario Kart Wii",
+      "console": "Wii",
+      "region": "Europe (PAL)",
+      "port_name": "WiiCompiled v0.9.10",
+      "status": "Accepted ( ⁠.iso / ⁠.rvz / ⁠.wbfs / ⁠.wia / ⁠.gcz)",
+      "notes": "Also accepts USA RMCE01 and JPN RMCJ01; rejects NTSC-K & patched discs",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "RMGE01",
+      "game": "Super Mario Galaxy",
+      "console": "Wii",
+      "region": "USA (NTSC-U)",
+      "port_name": "Nebula 2 (v2.0.0-beta.1) / Petari",
+      "status": "Beta Accepted",
+      "notes": "Also accepts PAL RMGP01 and JPN RMGJ01; Petari decomp 99.91% matched",
+      "verdict_url": "https://portverdict.com/gamecube-recompiled/"
+    },
+    {
+      "disc_id": "534507D6",
+      "game": "Sonic the Hedgehog (2006)",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "Marathon Recompiled",
+      "status": "Active Prebuilt",
+      "notes": "XenonRecomp Win/Linux/Mac ARM port; no Title Update req.; 7 opt. DLCs",
+      "verdict_url": "https://portverdict.com/sonic-06-pc-port/"
+    },
+    {
+      "disc_id": "4D5307F1",
+      "game": "Fable II (GOTY Edition)",
+      "console": "Xbox 360",
+      "region": "USA / Europe & German GOTY",
+      "port_name": "Fable 2 Recomp",
+      "status": "Early Recomp (WIP)",
+      "notes": "GOTY XEX SHA-256 only (US/EU 88c4ef2e... or DE 3f36e787...); Win D3D12 WIP",
+      "verdict_url": "https://portverdict.com/fable-2-pc-port/"
+    },
+    {
+      "disc_id": "43430817",
+      "game": "Asura's Wrath",
+      "console": "Xbox 360",
+      "region": "Worldwide (X360)",
+      "port_name": "Asura's Wrath Recompiled",
+      "status": "Preview (v0.4.9)",
+      "notes": "ReXGlue + Mantra Vulkan renderer (Win/Linux/Android Exp.); shader cache req.",
+      "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
+    }
+  ]
+}

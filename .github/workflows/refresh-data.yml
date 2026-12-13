@@ -1,0 +1,35 @@
+name: Refresh Open PC Port Metadata
+
+on:
+  schedule:
+    # Runs every 6 hours UTC (offset to :23)
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-dataset:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout dataset
+        uses: actions/checkout@v5
+
+      - name: Refresh public repository metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/refresh_patrol.py
+
+      - name: Commit updated metadata if changed
+        run: |
+          if git diff --quiet data/patrol-summary.json; then
+            echo "Dataset already up to date."
+            exit 0
+          fi
+          git config user.name "portverdict-data-bot"
+          git config user.email "contact@portverdict.com"
+          git add data/patrol-summary.json
+          git commit -m "data: refresh live PC port metadata ($(date -u +%Y-%m-%d))"
+          git push
