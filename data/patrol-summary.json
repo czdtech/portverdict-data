@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-16",
-  "checked_utc": "2026-12-16T06:01:58Z",
+  "checked_utc": "2026-12-16T17:26:59Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -302,7 +302,7 @@
       "latest_tag": "openmw-0.51.0",
       "badge": "openmw-0.51.0",
       "published_at": "2026-06-19",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenMW/openmw",
       "verdict_url": "https://portverdict.com/morrowind-pc-port/"
@@ -727,7 +727,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-11-20",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-12-16",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/arcanite24/pinyon-shift",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -962,9 +962,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.9",
-      "badge": "v0.9.9",
-      "published_at": "2026-12-13",
+      "latest_tag": "v0.9.10",
+      "badge": "v0.9.10",
+      "published_at": "2026-12-15",
       "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/PaulCombal/mw2-recompiled",
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.12",
       "badge": "trx-1.12",
       "published_at": "2026-11-02",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1390,7 +1390,7 @@
       "latest_tag": "v1.12.1",
       "badge": "v1.12.1",
       "published_at": "2026-01-08",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/exult/exult",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1591,10 +1591,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v5.0.1.ports.6.1",
-      "badge": "v5.0.1.ports.6.1",
-      "published_at": "2026-12-14",
-      "pushed_at": "2026-12-14",
+      "latest_tag": "v5.0.1.ports.7",
+      "badge": "v5.0.1.ports.7",
+      "published_at": "2026-12-16",
+      "pushed_at": "2026-12-16",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/linkzenic/2ship2harkinian-Ports",
       "verdict_url": "https://portverdict.com/majoras-mask-pc-port/"
@@ -1713,7 +1713,7 @@
       "latest_tag": "v4.3.0",
       "badge": "v4.3.0",
       "published_at": "2026-12-11",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "BSL-1.1 (MIT after 1 yr)",
       "repo_url": "https://github.com/QuiverLauncher/quiver-launcher",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1778,10 +1778,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "2026.12.14-0830",
-      "badge": "2026.12.14-0830",
-      "published_at": "2026-12-14",
-      "pushed_at": "2026-12-14",
+      "latest_tag": "2026.12.16-1557",
+      "badge": "2026.12.16-1557",
+      "published_at": "2026-12-16",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/PortsMaster/PortMaster-GUI",
       "verdict_url": "https://portverdict.com/steam-deck-ports/"
@@ -2206,7 +2206,7 @@
       "latest_tag": "v0.8.3",
       "badge": "v0.8.3",
       "published_at": "2026-11-16",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/RAC-Native/rac1-native-game",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2223,7 +2223,7 @@
       "latest_tag": "v0.4.1",
       "badge": "v0.4.1 (prerelease)",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/victor-takai/rogue-galaxy-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2240,7 +2240,7 @@
       "latest_tag": "v1.5.5",
       "badge": "v1.5.5",
       "published_at": "2026-12-10",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2254,9 +2254,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.2.35",
-      "badge": "v1.2.35",
-      "published_at": "2026-12-15",
+      "latest_tag": "v1.2.36",
+      "badge": "v1.2.36",
+      "published_at": "2026-12-16",
       "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
@@ -2274,7 +2274,7 @@
       "latest_tag": "v0.9.0",
       "badge": "v0.9.0",
       "published_at": "2026-12-13",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-16",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/TheBozos/TMB_Recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2563,7 +2563,7 @@
       "latest_tag": "v0.9.11",
       "badge": "v0.9.11",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/patchzyy/Wiicompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2886,7 +2886,7 @@
       "latest_tag": "v0.0.5",
       "badge": "v0.0.5",
       "published_at": "2026-11-09",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/exoteric33/ps2-native-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2903,7 +2903,7 @@
       "latest_tag": "woof_16.0.0",
       "badge": "woof_16.0.0",
       "published_at": "2026-09-08",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-16",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/woof",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2937,7 +2937,7 @@
       "latest_tag": "crispy-doom-7.2",
       "badge": "crispy-doom-7.2",
       "published_at": "2026-10-12",
-      "pushed_at": "2026-11-16",
+      "pushed_at": "2026-12-16",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/crispy-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2971,7 +2971,7 @@
       "latest_tag": "v1.1.1-cve-2025",
       "badge": "v1.1.1-cve-2025",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/Interkarma/daggerfall-unity",
       "verdict_url": "https://portverdict.com/daggerfall-pc-port/"
@@ -3476,9 +3476,9 @@
     "PaulCombal/mw2-recompiled": {
       "name": "MW2 Recompiled",
       "status": "active",
-      "latest_tag": "v0.9.9",
-      "badge": "v0.9.9",
-      "published_at": "2026-12-13",
+      "latest_tag": "v0.9.10",
+      "badge": "v0.9.10",
+      "published_at": "2026-12-15",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -3809,9 +3809,9 @@
     "linkzenic/2ship2harkinian-Ports": {
       "name": "2 Ship 2 Harkinian (Android)",
       "status": "active",
-      "latest_tag": "v5.0.1.ports.6.1",
-      "badge": "v5.0.1.ports.6.1",
-      "published_at": "2026-12-14",
+      "latest_tag": "v5.0.1.ports.7",
+      "badge": "v5.0.1.ports.7",
+      "published_at": "2026-12-16",
       "license": "CC0-1.0",
       "verdict_url": "https://portverdict.com/majoras-mask-pc-port/"
     },
@@ -3908,9 +3908,9 @@
     "PortsMaster/PortMaster-GUI": {
       "name": "PortMaster",
       "status": "active",
-      "latest_tag": "2026.12.14-0830",
-      "badge": "2026.12.14-0830",
-      "published_at": "2026-12-14",
+      "latest_tag": "2026.12.16-1557",
+      "badge": "2026.12.16-1557",
+      "published_at": "2026-12-16",
       "license": "MIT License",
       "verdict_url": "https://portverdict.com/steam-deck-ports/"
     },
@@ -4160,9 +4160,9 @@
     "GenissonEmilio/ShadowOfTheColossusPC": {
       "name": "ShadowOfTheColossusPC",
       "status": "active",
-      "latest_tag": "v1.2.35",
-      "badge": "v1.2.35",
-      "published_at": "2026-12-15",
+      "latest_tag": "v1.2.36",
+      "badge": "v1.2.36",
+      "published_at": "2026-12-16",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
