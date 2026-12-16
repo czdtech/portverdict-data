@@ -3,8 +3,8 @@
   "license": "CC0-1.0",
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
-  "checked_iso": "2026-12-15",
-  "checked_utc": "2026-12-15T10:12:08Z",
+  "checked_iso": "2026-12-16",
+  "checked_utc": "2026-12-16T06:01:58Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -15,7 +15,7 @@
     "tracked_repos_label": "174 audited",
     "rom_hashes_label": "88 SHA-1s",
     "disc_ids_label": "48 IDs",
-    "checked_iso": "2026-12-15"
+    "checked_iso": "2026-12-16"
   },
   "repos": [
     {
@@ -47,7 +47,7 @@
       "latest_tag": "1.0.3",
       "badge": "1.0.3",
       "published_at": "2026-10-11",
-      "pushed_at": "2026-11-09",
+      "pushed_at": "2026-12-15",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/HarbourMasters/PaperBoat",
       "verdict_url": "https://portverdict.com/paper-mario-pc-port/"
@@ -234,7 +234,7 @@
       "latest_tag": "v0.9.2",
       "badge": "v0.9.2",
       "published_at": "2026-02-13",
-      "pushed_at": "2026-11-12",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/sonicdcer/MarioKart64Recomp",
       "verdict_url": "https://portverdict.com/mario-kart-64-pc-port/"
@@ -302,7 +302,7 @@
       "latest_tag": "openmw-0.51.0",
       "badge": "openmw-0.51.0",
       "published_at": "2026-06-19",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenMW/openmw",
       "verdict_url": "https://portverdict.com/morrowind-pc-port/"
@@ -336,7 +336,7 @@
       "latest_tag": "v0.3.9",
       "badge": "v0.3.9",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-15",
       "license": "ISC License",
       "repo_url": "https://github.com/open-goal/jak-project",
       "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
@@ -353,7 +353,7 @@
       "latest_tag": "5.0.3",
       "badge": "5.0.3",
       "published_at": "2026-09-23",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0 (code; see BRANDING-LICENSE.md)",
       "repo_url": "https://github.com/UZDoom/UZDoom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -523,7 +523,7 @@
       "latest_tag": "v1.0.0",
       "badge": "v1.0.0",
       "published_at": "2026-08-23",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://gitlab.com/sonicdcer/ExtremeGRecomp",
       "verdict_url": "https://portverdict.com/n64-recompiled/"
@@ -608,7 +608,7 @@
       "latest_tag": "v0.6.2",
       "badge": "v0.6.2",
       "published_at": "2026-12-10",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "MPL-2.0",
       "repo_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
       "verdict_url": "https://portverdict.com/wind-waker-pc-port/"
@@ -877,10 +877,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.11",
-      "badge": "v0.9.11",
-      "published_at": "2026-12-13",
-      "pushed_at": "2026-12-13",
+      "latest_tag": "v0.9.12",
+      "badge": "v0.9.12",
+      "published_at": "2026-12-15",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/gamboozino/ng2recomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -897,7 +897,7 @@
       "latest_tag": "source (main)",
       "badge": "source (main)",
       "published_at": "",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0-only (+ Attribution)",
       "repo_url": "https://github.com/mzzvxm/LARecomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -965,7 +965,7 @@
       "latest_tag": "v0.9.9",
       "badge": "v0.9.9",
       "published_at": "2026-12-13",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/PaulCombal/mw2-recompiled",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -979,10 +979,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.4.17",
-      "badge": "v0.4.17",
-      "published_at": "2026-12-12",
-      "pushed_at": "2026-12-12",
+      "latest_tag": "v0.4.21",
+      "badge": "v0.4.21",
+      "published_at": "2026-12-16",
+      "pushed_at": "2026-12-16",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1135,7 +1135,7 @@
       "latest_tag": "v0.5.8",
       "badge": "v0.5.8",
       "published_at": "2026-12-06",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRCT2/OpenRCT2",
       "verdict_url": "https://portverdict.com/rollercoaster-tycoon-2-pc-port/"
@@ -1152,7 +1152,7 @@
       "latest_tag": "15.3",
       "badge": "15.3",
       "published_at": "2026-04-04",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-16",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1220,7 +1220,7 @@
       "latest_tag": "1.36 / rolling",
       "badge": "1.36 / rolling",
       "published_at": "",
-      "pushed_at": "2026-11-04",
+      "pushed_at": "2026-12-15",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/ioquake/ioq3",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1322,7 +1322,7 @@
       "latest_tag": "v0.70.3",
       "badge": "v0.70.3",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "MIT License (LICENSE.txt)",
       "repo_url": "https://github.com/CorsixTH/CorsixTH",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1339,7 +1339,7 @@
       "latest_tag": "v1.8.0",
       "badge": "v1.8.0",
       "published_at": "2025-07-31",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-15",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/bvschaik/julius",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1373,7 +1373,7 @@
       "latest_tag": "1.7.5",
       "badge": "1.7.5",
       "published_at": "2026-08-15",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/vcmi/vcmi",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1390,7 +1390,7 @@
       "latest_tag": "v1.12.1",
       "badge": "v1.12.1",
       "published_at": "2026-01-08",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/exult/exult",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1407,7 +1407,7 @@
       "latest_tag": "v2026.4.0",
       "badge": "v2026.4.0",
       "published_at": "2026-10-11",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/scummvm/scummvm",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-15",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1509,7 +1509,7 @@
       "latest_tag": "release_26_2_0",
       "badge": "release_26_2_0",
       "published_at": "2026-11-03",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "Volition Non-Commercial + SCP Unlicense",
       "repo_url": "https://github.com/scp-fs2open/fs2open.github.com",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1642,10 +1642,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "0.51.0-23",
-      "badge": "0.51.0-23",
-      "published_at": "2026-12-12",
-      "pushed_at": "2026-12-12",
+      "latest_tag": "0.51.0-24",
+      "badge": "0.51.0-24",
+      "published_at": "2026-12-15",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Andiweli/OpenMW-Android",
       "verdict_url": "https://portverdict.com/morrowind-pc-port/"
@@ -1730,7 +1730,7 @@
       "latest_tag": "v0.95.0-beta.2",
       "badge": "v0.95.0-beta.2 (prerelease)",
       "published_at": "2026-12-12",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/elripalda/RecompLauncher",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1900,7 +1900,7 @@
       "latest_tag": "v2.22.4",
       "badge": "v2.22.4",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-15",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2101,9 +2101,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.12.4",
-      "badge": "v0.12.4",
-      "published_at": "2026-12-12",
+      "latest_tag": "v0.12.5",
+      "badge": "v0.12.5",
+      "published_at": "2026-12-15",
       "pushed_at": "2026-12-15",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/nathanialf/ico-pc",
@@ -2254,10 +2254,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.2.34",
-      "badge": "v1.2.34",
-      "published_at": "2026-12-14",
-      "pushed_at": "2026-12-14",
+      "latest_tag": "v1.2.35",
+      "badge": "v1.2.35",
+      "published_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2427,7 +2427,7 @@
       "latest_tag": "54.46% Code",
       "badge": "54.46% Code",
       "published_at": "",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/doldecomp/sms",
       "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
@@ -2580,7 +2580,7 @@
       "latest_tag": "v2.0.0-beta.1",
       "badge": "v2.0.0-beta.1",
       "published_at": "2026-11-23",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/keepvaibin/nebula",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2614,7 +2614,7 @@
       "latest_tag": "v1.1.7",
       "badge": "v1.1.7",
       "published_at": "2026-12-02",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-16",
       "license": "No License (Public Repo)",
       "repo_url": "https://github.com/rob646464/luigis-mansion-recompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2665,7 +2665,7 @@
       "latest_tag": "v0.7.1",
       "badge": "v0.7.1",
       "published_at": "2026-12-11",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/chasem-dev/orre-launcher",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2784,7 +2784,7 @@
       "latest_tag": "rolling-main",
       "badge": "rolling-main",
       "published_at": "",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/encounter/aurora",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2852,7 +2852,7 @@
       "latest_tag": "1.6.1",
       "badge": "1.6.1",
       "published_at": "2026-11-15",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "MIT License",
       "repo_url": "https://github.com/himdo/Fable-2-Recomp",
       "verdict_url": "https://portverdict.com/fable-2-pc-port/"
@@ -3431,9 +3431,9 @@
     "gamboozino/ng2recomp": {
       "name": "NG2 Recompiled",
       "status": "active",
-      "latest_tag": "v0.9.11",
-      "badge": "v0.9.11",
-      "published_at": "2026-12-13",
+      "latest_tag": "v0.9.12",
+      "badge": "v0.9.12",
+      "published_at": "2026-12-15",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -3485,9 +3485,9 @@
     "santiquiroz/gears-of-war-2-pc-port": {
       "name": "Gears of War 2 PC Port",
       "status": "active",
-      "latest_tag": "v0.4.17",
-      "badge": "v0.4.17",
-      "published_at": "2026-12-12",
+      "latest_tag": "v0.4.21",
+      "badge": "v0.4.21",
+      "published_at": "2026-12-16",
       "license": "BSD-3-Clause",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -3836,9 +3836,9 @@
     "Andiweli/OpenMW-Android": {
       "name": "OpenMW Android (Andiweli / CaveBros)",
       "status": "active",
-      "latest_tag": "0.51.0-23",
-      "badge": "0.51.0-23",
-      "published_at": "2026-12-12",
+      "latest_tag": "0.51.0-24",
+      "badge": "0.51.0-24",
+      "published_at": "2026-12-15",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/morrowind-pc-port/"
     },
@@ -4079,9 +4079,9 @@
     "nathanialf/ico-pc": {
       "name": "ico-pc",
       "status": "active",
-      "latest_tag": "v0.12.4",
-      "badge": "v0.12.4",
-      "published_at": "2026-12-12",
+      "latest_tag": "v0.12.5",
+      "badge": "v0.12.5",
+      "published_at": "2026-12-15",
       "license": "MIT (LICENSE)",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
@@ -4160,9 +4160,9 @@
     "GenissonEmilio/ShadowOfTheColossusPC": {
       "name": "ShadowOfTheColossusPC",
       "status": "active",
-      "latest_tag": "v1.2.34",
-      "badge": "v1.2.34",
-      "published_at": "2026-12-14",
+      "latest_tag": "v1.2.35",
+      "badge": "v1.2.35",
+      "published_at": "2026-12-15",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
