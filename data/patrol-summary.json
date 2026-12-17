@@ -3,8 +3,8 @@
   "license": "CC0-1.0",
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
-  "checked_iso": "2026-12-16",
-  "checked_utc": "2026-12-16T17:26:59Z",
+  "checked_iso": "2026-12-17",
+  "checked_utc": "2026-12-17T00:25:09Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -15,7 +15,7 @@
     "tracked_repos_label": "174 audited",
     "rom_hashes_label": "88 SHA-1s",
     "disc_ids_label": "48 IDs",
-    "checked_iso": "2026-12-16"
+    "checked_iso": "2026-12-17"
   },
   "repos": [
     {
@@ -47,7 +47,7 @@
       "latest_tag": "1.0.3",
       "badge": "1.0.3",
       "published_at": "2026-10-11",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/HarbourMasters/PaperBoat",
       "verdict_url": "https://portverdict.com/paper-mario-pc-port/"
@@ -200,7 +200,7 @@
       "latest_tag": "1.2.2",
       "badge": "1.2.2",
       "published_at": "2026-10-30",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-16",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/HarbourMasters/Lighthouse",
       "verdict_url": "https://portverdict.com/banjo-kazooie-pc-port/"
@@ -353,7 +353,7 @@
       "latest_tag": "5.0.3",
       "badge": "5.0.3",
       "published_at": "2026-09-23",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-3.0 (code; see BRANDING-LICENSE.md)",
       "repo_url": "https://github.com/UZDoom/UZDoom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -574,7 +574,7 @@
       "latest_tag": "v2.0.3",
       "badge": "v2.0.3",
       "published_at": "2026-09-30",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-17",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/TwilitRealm/dusklight",
       "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
@@ -795,7 +795,7 @@
       "latest_tag": "v1.6.0",
       "badge": "v1.6.0",
       "published_at": "2026-12-15",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/zolaware/reblue",
       "verdict_url": "https://portverdict.com/blue-dragon-pc-port/"
@@ -897,7 +897,7 @@
       "latest_tag": "source (main)",
       "badge": "source (main)",
       "published_at": "",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "license": "GPL-3.0-only (+ Attribution)",
       "repo_url": "https://github.com/mzzvxm/LARecomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1203,7 +1203,7 @@
       "latest_tag": "v0.30.2",
       "badge": "v0.30.2",
       "published_at": "2026-12-02",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-16",
       "license": "GPL-2.0 (prboom2/COPYING)",
       "repo_url": "https://github.com/dsda-org/dsda-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -1373,7 +1373,7 @@
       "latest_tag": "1.7.5",
       "badge": "1.7.5",
       "published_at": "2026-08-15",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/vcmi/vcmi",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1985,7 +1985,7 @@
       "latest_tag": "Source WIP",
       "badge": "Source WIP",
       "published_at": "",
-      "pushed_at": "2026-11-08",
+      "pushed_at": "2026-12-16",
       "license": "No License (Public Repo)",
       "repo_url": "https://github.com/Mr-Wiseguy/banjo-tooie",
       "verdict_url": "https://portverdict.com/banjo-tooie-pc-port/"
@@ -2223,7 +2223,7 @@
       "latest_tag": "v0.4.1",
       "badge": "v0.4.1 (prerelease)",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/victor-takai/rogue-galaxy-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2254,8 +2254,8 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.2.36",
-      "badge": "v1.2.36",
+      "latest_tag": "v1.2.38",
+      "badge": "v1.2.38",
       "published_at": "2026-12-16",
       "pushed_at": "2026-12-16",
       "license": "GPL-3.0",
@@ -2271,9 +2271,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.0",
-      "badge": "v0.9.0",
-      "published_at": "2026-12-13",
+      "latest_tag": "v0.11.0",
+      "badge": "v0.11.0",
+      "published_at": "2026-12-16",
       "pushed_at": "2026-12-16",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/TheBozos/TMB_Recomp",
@@ -2665,7 +2665,7 @@
       "latest_tag": "v0.7.1",
       "badge": "v0.7.1",
       "published_at": "2026-12-11",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "license": "MIT License",
       "repo_url": "https://github.com/chasem-dev/orre-launcher",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -4160,8 +4160,8 @@
     "GenissonEmilio/ShadowOfTheColossusPC": {
       "name": "ShadowOfTheColossusPC",
       "status": "active",
-      "latest_tag": "v1.2.36",
-      "badge": "v1.2.36",
+      "latest_tag": "v1.2.38",
+      "badge": "v1.2.38",
       "published_at": "2026-12-16",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -4169,9 +4169,9 @@
     "TheBozos/TMB_Recomp": {
       "name": "TMB_Recomp",
       "status": "active",
-      "latest_tag": "v0.9.0",
-      "badge": "v0.9.0",
-      "published_at": "2026-12-13",
+      "latest_tag": "v0.11.0",
+      "badge": "v0.11.0",
+      "published_at": "2026-12-16",
       "license": "MIT (LICENSE)",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
