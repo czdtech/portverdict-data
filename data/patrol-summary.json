@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-18",
-  "checked_utc": "2026-12-18T05:40:57Z",
+  "checked_utc": "2026-12-18T13:06:35Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -625,7 +625,7 @@
       "latest_tag": "v0.14.0",
       "badge": "v0.14.0",
       "published_at": "2026-12-13",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/chrissotraidis/bluewake",
       "verdict_url": "https://portverdict.com/wind-waker-pc-port/"
@@ -693,7 +693,7 @@
       "latest_tag": "v0.13.1",
       "badge": "v0.13.1",
       "published_at": "2026-12-13",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/rexglue/rexglue-sdk",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1152,7 +1152,7 @@
       "latest_tag": "15.3",
       "badge": "15.3",
       "published_at": "2026-04-04",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1373,7 +1373,7 @@
       "latest_tag": "1.7.5",
       "badge": "1.7.5",
       "published_at": "2026-08-15",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/vcmi/vcmi",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-18",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2104,7 +2104,7 @@
       "latest_tag": "v0.12.5",
       "badge": "v0.12.5",
       "published_at": "2026-12-15",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/nathanialf/ico-pc",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2223,7 +2223,7 @@
       "latest_tag": "v0.4.1",
       "badge": "v0.4.1 (prerelease)",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/victor-takai/rogue-galaxy-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2254,9 +2254,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.2.38",
-      "badge": "v1.2.38",
-      "published_at": "2026-12-16",
+      "latest_tag": "v1.2.39",
+      "badge": "v1.2.39",
+      "published_at": "2026-12-18",
       "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
@@ -2563,7 +2563,7 @@
       "latest_tag": "v0.9.12",
       "badge": "v0.9.12",
       "published_at": "2026-12-17",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/patchzyy/Wiicompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2971,7 +2971,7 @@
       "latest_tag": "v1.1.1-cve-2025",
       "badge": "v1.1.1-cve-2025",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "MIT License",
       "repo_url": "https://github.com/Interkarma/daggerfall-unity",
       "verdict_url": "https://portverdict.com/daggerfall-pc-port/"
@@ -4160,9 +4160,9 @@
     "GenissonEmilio/ShadowOfTheColossusPC": {
       "name": "ShadowOfTheColossusPC",
       "status": "active",
-      "latest_tag": "v1.2.38",
-      "badge": "v1.2.38",
-      "published_at": "2026-12-16",
+      "latest_tag": "v1.2.39",
+      "badge": "v1.2.39",
+      "published_at": "2026-12-18",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
