@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-18",
-  "checked_utc": "2026-12-18T13:06:35Z",
+  "checked_utc": "2026-12-18T22:14:33Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -30,7 +30,7 @@
       "latest_tag": "3.0.0",
       "badge": "3.0.0",
       "published_at": "2026-09-07",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-18",
       "license": "MIT License",
       "repo_url": "https://github.com/HarbourMasters/Ghostship",
       "verdict_url": "https://portverdict.com/ghostship/"
@@ -336,7 +336,7 @@
       "latest_tag": "v0.3.9",
       "badge": "v0.3.9",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-18",
       "license": "ISC License",
       "repo_url": "https://github.com/open-goal/jak-project",
       "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
@@ -761,7 +761,7 @@
       "latest_tag": "v1.0.1",
       "badge": "v1.0.1",
       "published_at": "2026-12-03",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/sonicnext-dev/MarathonRecomp",
       "verdict_url": "https://portverdict.com/sonic-06-pc-port/"
@@ -1135,7 +1135,7 @@
       "latest_tag": "v0.5.8",
       "badge": "v0.5.8",
       "published_at": "2026-12-06",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRCT2/OpenRCT2",
       "verdict_url": "https://portverdict.com/rollercoaster-tycoon-2-pc-port/"
@@ -1237,7 +1237,7 @@
       "latest_tag": "8.70",
       "badge": "8.70",
       "published_at": "",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-18",
       "license": "GPL-2.0 (LICENSE)",
       "repo_url": "https://github.com/yquake2/yquake2",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.12",
       "badge": "trx-1.12",
       "published_at": "2026-11-02",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-18",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1798,7 +1798,7 @@
       "latest_tag": "0.10.10b",
       "badge": "0.10.10b",
       "published_at": "2026-10-03",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/RetroDECK/RetroDECK",
       "verdict_url": "https://portverdict.com/steam-deck-ports/"
@@ -1815,7 +1815,7 @@
       "latest_tag": "2.7EA",
       "badge": "2.7EA",
       "published_at": "2026-09-14",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/dragoonDorise/EmuDeck",
       "verdict_url": "https://portverdict.com/steam-deck-ports/"
@@ -1900,7 +1900,7 @@
       "latest_tag": "v2.22.4",
       "badge": "v2.22.4",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2206,7 +2206,7 @@
       "latest_tag": "v0.8.3",
       "badge": "v0.8.3",
       "published_at": "2026-11-16",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "MIT License",
       "repo_url": "https://github.com/RAC-Native/rac1-native-game",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2679,10 +2679,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.6",
-      "badge": "v0.9.6",
-      "published_at": "2026-10-24",
-      "pushed_at": "2026-11-06",
+      "latest_tag": "v0.10.0",
+      "badge": "v0.10.0",
+      "published_at": "2026-12-18",
+      "pushed_at": "2026-12-18",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/griches/EternalDarknessRecomp",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2903,7 +2903,7 @@
       "latest_tag": "woof_16.0.0",
       "badge": "woof_16.0.0",
       "published_at": "2026-09-08",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-18",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/woof",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -4385,9 +4385,9 @@
     "griches/EternalDarknessRecomp": {
       "name": "Eternal Darkness Recomp",
       "status": "active",
-      "latest_tag": "v0.9.6",
-      "badge": "v0.9.6",
-      "published_at": "2026-10-24",
+      "latest_tag": "v0.10.0",
+      "badge": "v0.10.0",
+      "published_at": "2026-12-18",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
     },
