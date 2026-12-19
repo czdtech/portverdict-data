@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-19",
-  "checked_utc": "2026-12-19T05:30:29Z",
+  "checked_utc": "2026-12-19T12:36:15Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -591,7 +591,7 @@
       "latest_tag": "GC 100.00%",
       "badge": "GC 100.00%",
       "published_at": "",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-19",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/zeldaret/tp",
       "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
@@ -914,7 +914,7 @@
       "latest_tag": "v0.4.19",
       "badge": "v0.4.19",
       "published_at": "2026-11-23",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/shipa-2/Xerenge",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1135,7 +1135,7 @@
       "latest_tag": "v0.5.8",
       "badge": "v0.5.8",
       "published_at": "2026-12-06",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRCT2/OpenRCT2",
       "verdict_url": "https://portverdict.com/rollercoaster-tycoon-2-pc-port/"
@@ -1149,9 +1149,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "15.3",
-      "badge": "15.3",
-      "published_at": "2026-04-04",
+      "latest_tag": "16.0",
+      "badge": "16.0",
+      "published_at": "2026-12-19",
       "pushed_at": "2026-12-19",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
@@ -1237,7 +1237,7 @@
       "latest_tag": "8.70",
       "badge": "8.70",
       "published_at": "",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "GPL-2.0 (LICENSE)",
       "repo_url": "https://github.com/yquake2/yquake2",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1322,7 +1322,7 @@
       "latest_tag": "v0.70.3",
       "badge": "v0.70.3",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "MIT License (LICENSE.txt)",
       "repo_url": "https://github.com/CorsixTH/CorsixTH",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1339,7 +1339,7 @@
       "latest_tag": "v1.8.0",
       "badge": "v1.8.0",
       "published_at": "2025-07-31",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-19",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/bvschaik/julius",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1407,7 +1407,7 @@
       "latest_tag": "v2026.4.0",
       "badge": "v2026.4.0",
       "published_at": "2026-10-11",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/scummvm/scummvm",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1509,7 +1509,7 @@
       "latest_tag": "release_26_2_0",
       "badge": "release_26_2_0",
       "published_at": "2026-11-03",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "Volition Non-Commercial + SCP Unlicense",
       "repo_url": "https://github.com/scp-fs2open/fs2open.github.com",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1815,7 +1815,7 @@
       "latest_tag": "2.7EA",
       "badge": "2.7EA",
       "published_at": "2026-09-14",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/dragoonDorise/EmuDeck",
       "verdict_url": "https://portverdict.com/steam-deck-ports/"
@@ -2101,9 +2101,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.12.5",
-      "badge": "v0.12.5",
-      "published_at": "2026-12-15",
+      "latest_tag": "v0.12.6",
+      "badge": "v0.12.6",
+      "published_at": "2026-12-19",
       "pushed_at": "2026-12-19",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/nathanialf/ico-pc",
@@ -2155,7 +2155,7 @@
       "latest_tag": "launcher-v1.2.0",
       "badge": "launcher-v1.2.0",
       "published_at": "2026-12-06",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "Multi-License OSS (LICENSE)",
       "repo_url": "https://github.com/OpenRAC/OpenRAC",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2206,7 +2206,7 @@
       "latest_tag": "v0.8.3",
       "badge": "v0.8.3",
       "published_at": "2026-11-16",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "MIT License",
       "repo_url": "https://github.com/RAC-Native/rac1-native-game",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2223,7 +2223,7 @@
       "latest_tag": "v0.4.1",
       "badge": "v0.4.1 (prerelease)",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/victor-takai/rogue-galaxy-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2240,7 +2240,7 @@
       "latest_tag": "v1.5.5",
       "badge": "v1.5.5",
       "published_at": "2026-12-10",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2563,7 +2563,7 @@
       "latest_tag": "v0.9.12",
       "badge": "v0.9.12",
       "published_at": "2026-12-17",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-19",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/patchzyy/Wiicompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2631,7 +2631,7 @@
       "latest_tag": "v1.1.3",
       "badge": "v1.1.3",
       "published_at": "2026-12-13",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-19",
       "license": "MIT License",
       "repo_url": "https://github.com/gminustwo/mgs-snakes",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -3575,9 +3575,9 @@
     "OpenTTD/OpenTTD": {
       "name": "OpenTTD",
       "status": "active",
-      "latest_tag": "15.3",
-      "badge": "15.3",
-      "published_at": "2026-04-04",
+      "latest_tag": "16.0",
+      "badge": "16.0",
+      "published_at": "2026-12-19",
       "license": "GPL-2.0 (COPYING.md)",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
     },
@@ -4079,9 +4079,9 @@
     "nathanialf/ico-pc": {
       "name": "ico-pc",
       "status": "active",
-      "latest_tag": "v0.12.5",
-      "badge": "v0.12.5",
-      "published_at": "2026-12-15",
+      "latest_tag": "v0.12.6",
+      "badge": "v0.12.6",
+      "published_at": "2026-12-19",
       "license": "MIT (LICENSE)",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
