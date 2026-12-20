@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-20",
-  "checked_utc": "2026-12-20T12:42:09Z",
+  "checked_utc": "2026-12-20T21:48:47Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -166,7 +166,7 @@
       "latest_tag": "9.3.3",
       "badge": "9.3.3",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "Code: Public Repo (no LICENSE) / Assets: CC BY-NC 4.0",
       "repo_url": "https://github.com/HarbourMasters/Shipwright",
       "verdict_url": "https://portverdict.com/ocarina-of-time-pc-port/"
@@ -285,7 +285,7 @@
       "latest_tag": "1.5.5",
       "badge": "1.5.5",
       "published_at": "2025-10-30",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-20",
       "license": "Sustainable Use 1.0 (LICENSE.md)",
       "repo_url": "https://github.com/diasurgical/devilutionX",
       "verdict_url": "https://portverdict.com/diablo-1-pc-port/"
@@ -1135,7 +1135,7 @@
       "latest_tag": "v0.5.8",
       "badge": "v0.5.8",
       "published_at": "2026-12-06",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRCT2/OpenRCT2",
       "verdict_url": "https://portverdict.com/rollercoaster-tycoon-2-pc-port/"
@@ -1169,7 +1169,7 @@
       "latest_tag": "release-20250330",
       "badge": "release-20250330",
       "published_at": "2025-03-30",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRA/OpenRA",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1237,7 +1237,7 @@
       "latest_tag": "8.70",
       "badge": "8.70",
       "published_at": "",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-2.0 (LICENSE)",
       "repo_url": "https://github.com/yquake2/yquake2",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.12",
       "badge": "trx-1.12",
       "published_at": "2026-11-02",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1322,7 +1322,7 @@
       "latest_tag": "v0.70.3",
       "badge": "v0.70.3",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "MIT License (LICENSE.txt)",
       "repo_url": "https://github.com/CorsixTH/CorsixTH",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1509,7 +1509,7 @@
       "latest_tag": "release_26_2_0",
       "badge": "release_26_2_0",
       "published_at": "2026-11-03",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "Volition Non-Commercial + SCP Unlicense",
       "repo_url": "https://github.com/scp-fs2open/fs2open.github.com",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1900,7 +1900,7 @@
       "latest_tag": "v2.22.4",
       "badge": "v2.22.4",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2087,7 +2087,7 @@
       "latest_tag": "v0.4",
       "badge": "v0.4 (prerelease)",
       "published_at": "2026-04-05",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/ran-j/PS2Recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2237,9 +2237,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.5.5",
-      "badge": "v1.5.5",
-      "published_at": "2026-12-10",
+      "latest_tag": "v1.6.3",
+      "badge": "v1.6.3",
+      "published_at": "2026-12-20",
       "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
@@ -2580,7 +2580,7 @@
       "latest_tag": "v2.0.0-beta.1",
       "badge": "v2.0.0-beta.1",
       "published_at": "2026-11-23",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/keepvaibin/nebula",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2648,7 +2648,7 @@
       "latest_tag": "v1.5.4",
       "badge": "v1.5.4",
       "published_at": "2026-12-13",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-20",
       "license": "MIT License",
       "repo_url": "https://github.com/gminustwo/red_two",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2852,7 +2852,7 @@
       "latest_tag": "1.7.0",
       "badge": "1.7.0",
       "published_at": "2026-12-17",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "MIT License",
       "repo_url": "https://github.com/himdo/Fable-2-Recomp",
       "verdict_url": "https://portverdict.com/fable-2-pc-port/"
@@ -2920,7 +2920,7 @@
       "latest_tag": "chocolate-doom-3.1.1",
       "badge": "chocolate-doom-3.1.1",
       "published_at": "2025-08-16",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/chocolate-doom/chocolate-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2954,7 +2954,7 @@
       "latest_tag": "v0.13.0",
       "badge": "v0.13.0",
       "published_at": "2024-01-29",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-20",
       "license": "BSD-3-Clause (COPYING.adoc)",
       "repo_url": "https://github.com/freedoom/freedoom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -4151,9 +4151,9 @@
     "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": {
       "name": "TimeSplitters 2: Crystal Cut",
       "status": "active",
-      "latest_tag": "v1.5.5",
-      "badge": "v1.5.5",
-      "published_at": "2026-12-10",
+      "latest_tag": "v1.6.3",
+      "badge": "v1.6.3",
+      "published_at": "2026-12-20",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
