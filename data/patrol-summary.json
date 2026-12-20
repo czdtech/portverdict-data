@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-20",
-  "checked_utc": "2026-12-20T05:25:00Z",
+  "checked_utc": "2026-12-20T12:42:09Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -591,7 +591,7 @@
       "latest_tag": "GC 100.00%",
       "badge": "GC 100.00%",
       "published_at": "",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/zeldaret/tp",
       "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
@@ -1356,7 +1356,7 @@
       "latest_tag": "v4.0.0",
       "badge": "v4.0.0",
       "published_at": "2023-12-28",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/Keriew/augustus",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-20",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1934,7 +1934,7 @@
       "latest_tag": "v3.2.22",
       "badge": "v3.2.22",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-20",
       "license": "MIT License",
       "repo_url": "https://github.com/ebkr/r2modmanPlus",
       "verdict_url": "https://portverdict.com/n64-recompiled/"
@@ -2104,7 +2104,7 @@
       "latest_tag": "v0.12.6",
       "badge": "v0.12.6",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/nathanialf/ico-pc",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2240,7 +2240,7 @@
       "latest_tag": "v1.5.5",
       "badge": "v1.5.5",
       "published_at": "2026-12-10",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2665,7 +2665,7 @@
       "latest_tag": "v0.7.1",
       "badge": "v0.7.1",
       "published_at": "2026-12-11",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "license": "MIT License",
       "repo_url": "https://github.com/chasem-dev/orre-launcher",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2699,7 +2699,7 @@
       "latest_tag": "v0.7.0",
       "badge": "v0.7.0",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-20",
       "license": "MIT License",
       "repo_url": "https://github.com/LLCOOLT/paper-cut",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2883,10 +2883,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.0.5",
-      "badge": "v0.0.5",
-      "published_at": "2026-11-09",
-      "pushed_at": "2026-12-17",
+      "latest_tag": "v0.1.0",
+      "badge": "v0.1.0",
+      "published_at": "2026-12-20",
+      "pushed_at": "2026-12-20",
       "license": "MIT License",
       "repo_url": "https://github.com/exoteric33/ps2-native-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -4493,9 +4493,9 @@
     "exoteric33/ps2-native-recomp": {
       "name": "ps2-native-recomp",
       "status": "active",
-      "latest_tag": "v0.0.5",
-      "badge": "v0.0.5",
-      "published_at": "2026-11-09",
+      "latest_tag": "v0.1.0",
+      "badge": "v0.1.0",
+      "published_at": "2026-12-20",
       "license": "MIT License",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
