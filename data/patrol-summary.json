@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-21",
-  "checked_utc": "2026-12-21T05:57:43Z",
+  "checked_utc": "2026-12-21T15:53:27Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -200,7 +200,7 @@
       "latest_tag": "1.2.2",
       "badge": "1.2.2",
       "published_at": "2026-10-30",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-21",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/HarbourMasters/Lighthouse",
       "verdict_url": "https://portverdict.com/banjo-kazooie-pc-port/"
@@ -506,7 +506,7 @@
       "latest_tag": "1.1.1",
       "badge": "1.1.1",
       "published_at": "2026-10-29",
-      "pushed_at": "2026-10-29",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/SlaveOfIDO/blastcorps-recomp",
       "verdict_url": "https://portverdict.com/blast-corps-pc-port/"
@@ -608,7 +608,7 @@
       "latest_tag": "v0.6.2",
       "badge": "v0.6.2",
       "published_at": "2026-12-10",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MPL-2.0",
       "repo_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
       "verdict_url": "https://portverdict.com/wind-waker-pc-port/"
@@ -761,7 +761,7 @@
       "latest_tag": "v1.0.1",
       "badge": "v1.0.1",
       "published_at": "2026-12-03",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/sonicnext-dev/MarathonRecomp",
       "verdict_url": "https://portverdict.com/sonic-06-pc-port/"
@@ -1152,7 +1152,7 @@
       "latest_tag": "16.0",
       "badge": "16.0",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-21",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.12",
       "badge": "trx-1.12",
       "published_at": "2026-11-02",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1322,7 +1322,7 @@
       "latest_tag": "v0.70.3",
       "badge": "v0.70.3",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MIT License (LICENSE.txt)",
       "repo_url": "https://github.com/CorsixTH/CorsixTH",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1390,7 +1390,7 @@
       "latest_tag": "v1.12.1",
       "badge": "v1.12.1",
       "published_at": "2026-01-08",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-21",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/exult/exult",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1900,7 +1900,7 @@
       "latest_tag": "v2.22.4",
       "badge": "v2.22.4",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2104,7 +2104,7 @@
       "latest_tag": "v0.12.6",
       "badge": "v0.12.6",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MIT (LICENSE)",
       "repo_url": "https://github.com/nathanialf/ico-pc",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2206,7 +2206,7 @@
       "latest_tag": "v0.8.3",
       "badge": "v0.8.3",
       "published_at": "2026-11-16",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MIT License",
       "repo_url": "https://github.com/RAC-Native/rac1-native-game",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2237,10 +2237,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.6.4",
-      "badge": "v1.6.4",
-      "published_at": "2026-12-20",
-      "pushed_at": "2026-12-20",
+      "latest_tag": "v1.6.5",
+      "badge": "v1.6.5",
+      "published_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2254,9 +2254,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.2.40",
-      "badge": "v1.2.40",
-      "published_at": "2026-12-20",
+      "latest_tag": "v1.2.41",
+      "badge": "v1.2.41",
+      "published_at": "2026-12-21",
       "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
@@ -2563,7 +2563,7 @@
       "latest_tag": "v0.9.12",
       "badge": "v0.9.12",
       "published_at": "2026-12-17",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/patchzyy/Wiicompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2665,7 +2665,7 @@
       "latest_tag": "v0.7.1",
       "badge": "v0.7.1",
       "published_at": "2026-12-11",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MIT License",
       "repo_url": "https://github.com/chasem-dev/orre-launcher",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2699,7 +2699,7 @@
       "latest_tag": "v0.7.0",
       "badge": "v0.7.0",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MIT License",
       "repo_url": "https://github.com/LLCOOLT/paper-cut",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2903,7 +2903,7 @@
       "latest_tag": "woof_16.0.0",
       "badge": "woof_16.0.0",
       "published_at": "2026-09-08",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-21",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/woof",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2920,7 +2920,7 @@
       "latest_tag": "chocolate-doom-3.1.1",
       "badge": "chocolate-doom-3.1.1",
       "published_at": "2025-08-16",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/chocolate-doom/chocolate-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2937,7 +2937,7 @@
       "latest_tag": "crispy-doom-7.2",
       "badge": "crispy-doom-7.2",
       "published_at": "2026-10-12",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-21",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/crispy-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -4151,18 +4151,18 @@
     "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": {
       "name": "TimeSplitters 2: Crystal Cut",
       "status": "active",
-      "latest_tag": "v1.6.4",
-      "badge": "v1.6.4",
-      "published_at": "2026-12-20",
+      "latest_tag": "v1.6.5",
+      "badge": "v1.6.5",
+      "published_at": "2026-12-21",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
     "GenissonEmilio/ShadowOfTheColossusPC": {
       "name": "ShadowOfTheColossusPC",
       "status": "active",
-      "latest_tag": "v1.2.40",
-      "badge": "v1.2.40",
-      "published_at": "2026-12-20",
+      "latest_tag": "v1.2.41",
+      "badge": "v1.2.41",
+      "published_at": "2026-12-21",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
