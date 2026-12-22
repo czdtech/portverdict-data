@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-22",
-  "checked_utc": "2026-12-22T14:26:19Z",
+  "checked_utc": "2026-12-22T23:23:47Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -877,10 +877,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.13",
-      "badge": "v0.9.13",
-      "published_at": "2026-12-21",
-      "pushed_at": "2026-12-21",
+      "latest_tag": "v0.9.15",
+      "badge": "v0.9.15",
+      "published_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/gamboozino/ng2recomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1118,7 +1118,7 @@
       "latest_tag": "100% Source",
       "badge": "100% Source",
       "published_at": "",
-      "pushed_at": "2026-10-23",
+      "pushed_at": "2026-12-22",
       "license": "No License (Public Repo)",
       "repo_url": "https://github.com/pmret/papermario",
       "verdict_url": "https://portverdict.com/paper-mario-pc-port/"
@@ -1237,7 +1237,7 @@
       "latest_tag": "8.70",
       "badge": "8.70",
       "published_at": "",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-22",
       "license": "GPL-2.0 (LICENSE)",
       "repo_url": "https://github.com/yquake2/yquake2",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1747,7 +1747,7 @@
       "latest_tag": "v0.38.0",
       "badge": "v0.38.0",
       "published_at": "2026-12-03",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/TanookiStudios/decomp-buddy",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1900,7 +1900,7 @@
       "latest_tag": "v2.22.4",
       "badge": "v2.22.4",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1934,7 +1934,7 @@
       "latest_tag": "v3.2.22",
       "badge": "v3.2.22",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-22",
       "license": "MIT License",
       "repo_url": "https://github.com/ebkr/r2modmanPlus",
       "verdict_url": "https://portverdict.com/n64-recompiled/"
@@ -2087,7 +2087,7 @@
       "latest_tag": "v0.4",
       "badge": "v0.4 (prerelease)",
       "published_at": "2026-04-05",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/ran-j/PS2Recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2271,8 +2271,8 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.12.1",
-      "badge": "v0.12.1",
+      "latest_tag": "v0.12.2",
+      "badge": "v0.12.2",
       "published_at": "2026-12-22",
       "pushed_at": "2026-12-22",
       "license": "MIT (LICENSE)",
@@ -2560,8 +2560,8 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.13",
-      "badge": "v0.9.13",
+      "latest_tag": "v0.9.14",
+      "badge": "v0.9.14",
       "published_at": "2026-12-22",
       "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
@@ -2886,7 +2886,7 @@
       "latest_tag": "v0.1.0",
       "badge": "v0.1.0",
       "published_at": "2026-12-20",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-22",
       "license": "MIT License",
       "repo_url": "https://github.com/exoteric33/ps2-native-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2903,7 +2903,7 @@
       "latest_tag": "woof_16.0.0",
       "badge": "woof_16.0.0",
       "published_at": "2026-09-08",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/woof",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2920,7 +2920,7 @@
       "latest_tag": "chocolate-doom-3.1.1",
       "badge": "chocolate-doom-3.1.1",
       "published_at": "2025-08-16",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/chocolate-doom/chocolate-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2954,7 +2954,7 @@
       "latest_tag": "v0.13.0",
       "badge": "v0.13.0",
       "published_at": "2024-01-29",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "BSD-3-Clause (COPYING.adoc)",
       "repo_url": "https://github.com/freedoom/freedoom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -3431,9 +3431,9 @@
     "gamboozino/ng2recomp": {
       "name": "NG2 Recompiled",
       "status": "active",
-      "latest_tag": "v0.9.13",
-      "badge": "v0.9.13",
-      "published_at": "2026-12-21",
+      "latest_tag": "v0.9.15",
+      "badge": "v0.9.15",
+      "published_at": "2026-12-22",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -4169,8 +4169,8 @@
     "TheBozos/TMB_Recomp": {
       "name": "TMB_Recomp",
       "status": "active",
-      "latest_tag": "v0.12.1",
-      "badge": "v0.12.1",
+      "latest_tag": "v0.12.2",
+      "badge": "v0.12.2",
       "published_at": "2026-12-22",
       "license": "MIT (LICENSE)",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -4322,8 +4322,8 @@
     "patchzyy/Wiicompiled": {
       "name": "WiiCompiled",
       "status": "active",
-      "latest_tag": "v0.9.13",
-      "badge": "v0.9.13",
+      "latest_tag": "v0.9.14",
+      "badge": "v0.9.14",
       "published_at": "2026-12-22",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
