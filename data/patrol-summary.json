@@ -3,8 +3,8 @@
   "license": "CC0-1.0",
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
-  "checked_iso": "2026-12-21",
-  "checked_utc": "2026-12-21T15:53:27Z",
+  "checked_iso": "2026-12-22",
+  "checked_utc": "2026-12-22T00:52:54Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -15,7 +15,7 @@
     "tracked_repos_label": "174 audited",
     "rom_hashes_label": "88 SHA-1s",
     "disc_ids_label": "48 IDs",
-    "checked_iso": "2026-12-21"
+    "checked_iso": "2026-12-22"
   },
   "repos": [
     {
@@ -336,7 +336,7 @@
       "latest_tag": "v0.3.9",
       "badge": "v0.3.9",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-21",
       "license": "ISC License",
       "repo_url": "https://github.com/open-goal/jak-project",
       "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
@@ -727,7 +727,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-11-20",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-21",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/arcanite24/pinyon-shift",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -744,7 +744,7 @@
       "latest_tag": "v0.5.0",
       "badge": "v0.5.0",
       "published_at": "2026-12-11",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -795,7 +795,7 @@
       "latest_tag": "v1.6.0",
       "badge": "v1.6.0",
       "published_at": "2026-12-15",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-22",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/zolaware/reblue",
       "verdict_url": "https://portverdict.com/blue-dragon-pc-port/"
@@ -877,10 +877,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.9.12",
-      "badge": "v0.9.12",
-      "published_at": "2026-12-15",
-      "pushed_at": "2026-12-17",
+      "latest_tag": "v0.9.13",
+      "badge": "v0.9.13",
+      "published_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/gamboozino/ng2recomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -945,10 +945,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v2.1.4",
-      "badge": "v2.1.4",
-      "published_at": "2026-12-01",
-      "pushed_at": "2026-12-01",
+      "latest_tag": "v2.1.5",
+      "badge": "v2.1.5",
+      "published_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/TekRantGaming/king-kong-recompiled",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1339,7 +1339,7 @@
       "latest_tag": "v1.8.0",
       "badge": "v1.8.0",
       "published_at": "2025-07-31",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-21",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/bvschaik/julius",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1730,7 +1730,7 @@
       "latest_tag": "v0.95.0-beta.2",
       "badge": "v0.95.0-beta.2 (prerelease)",
       "published_at": "2026-12-12",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/elripalda/RecompLauncher",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1747,7 +1747,7 @@
       "latest_tag": "v0.38.0",
       "badge": "v0.38.0",
       "published_at": "2026-12-03",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/TanookiStudios/decomp-buddy",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1917,7 +1917,7 @@
       "latest_tag": "v0.5.23",
       "badge": "v0.5.23",
       "published_at": "2026-11-26",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/lutris/lutris",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2206,7 +2206,7 @@
       "latest_tag": "v0.8.3",
       "badge": "v0.8.3",
       "published_at": "2026-11-16",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "MIT License",
       "repo_url": "https://github.com/RAC-Native/rac1-native-game",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2223,7 +2223,7 @@
       "latest_tag": "v0.4.1",
       "badge": "v0.4.1 (prerelease)",
       "published_at": "2026-12-14",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/victor-takai/rogue-galaxy-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2257,7 +2257,7 @@
       "latest_tag": "v1.2.41",
       "badge": "v1.2.41",
       "published_at": "2026-12-21",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2359,7 +2359,7 @@
       "latest_tag": "source-main",
       "badge": "source-main",
       "published_at": "2026-10-03",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-22",
       "license": "MIT License",
       "repo_url": "https://github.com/chasem-dev/sms-pc-port",
       "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
@@ -2376,7 +2376,7 @@
       "latest_tag": "v1.2.0",
       "badge": "v1.2.0",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-22",
       "license": "MIT License",
       "repo_url": "https://github.com/chasem-dev/sms-launcher",
       "verdict_url": "https://portverdict.com/super-mario-sunshine-pc-port/"
@@ -2458,10 +2458,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v3.15.1",
-      "badge": "v3.15.1",
-      "published_at": "2026-10-21",
-      "pushed_at": "2026-10-21",
+      "latest_tag": "v3.15.3",
+      "badge": "v3.15.3",
+      "published_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
       "license": "MIT License",
       "repo_url": "https://github.com/DabDavis/perfect-dark-dabs-mod",
       "verdict_url": "https://portverdict.com/perfect-dark-pc-port/"
@@ -2580,7 +2580,7 @@
       "latest_tag": "v2.0.0-beta.1",
       "badge": "v2.0.0-beta.1",
       "published_at": "2026-11-23",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/keepvaibin/nebula",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2594,10 +2594,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.4.2",
-      "badge": "v0.4.2",
-      "published_at": "2026-10-21",
-      "pushed_at": "2026-10-20",
+      "latest_tag": "v0.5.0",
+      "badge": "v0.5.0",
+      "published_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
       "license": "GPL-3.0 (port layer)",
       "repo_url": "https://github.com/999sian/melee-pc",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2852,7 +2852,7 @@
       "latest_tag": "1.7.0",
       "badge": "1.7.0",
       "published_at": "2026-12-17",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-21",
       "license": "MIT License",
       "repo_url": "https://github.com/himdo/Fable-2-Recomp",
       "verdict_url": "https://portverdict.com/fable-2-pc-port/"
@@ -3431,9 +3431,9 @@
     "gamboozino/ng2recomp": {
       "name": "NG2 Recompiled",
       "status": "active",
-      "latest_tag": "v0.9.12",
-      "badge": "v0.9.12",
-      "published_at": "2026-12-15",
+      "latest_tag": "v0.9.13",
+      "badge": "v0.9.13",
+      "published_at": "2026-12-21",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -3467,9 +3467,9 @@
     "TekRantGaming/king-kong-recompiled": {
       "name": "King Kong Recompiled",
       "status": "active",
-      "latest_tag": "v2.1.4",
-      "badge": "v2.1.4",
-      "published_at": "2026-12-01",
+      "latest_tag": "v2.1.5",
+      "badge": "v2.1.5",
+      "published_at": "2026-12-21",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -4268,9 +4268,9 @@
     "DabDavis/perfect-dark-dabs-mod": {
       "name": "Perfect Dark: Dab's Mod",
       "status": "active",
-      "latest_tag": "v3.15.1",
-      "badge": "v3.15.1",
-      "published_at": "2026-10-21",
+      "latest_tag": "v3.15.3",
+      "badge": "v3.15.3",
+      "published_at": "2026-12-22",
       "license": "MIT License",
       "verdict_url": "https://portverdict.com/perfect-dark-pc-port/"
     },
@@ -4340,9 +4340,9 @@
     "999sian/melee-pc": {
       "name": "melee-pc (Aurora)",
       "status": "active",
-      "latest_tag": "v0.4.2",
-      "badge": "v0.4.2",
-      "published_at": "2026-10-21",
+      "latest_tag": "v0.5.0",
+      "badge": "v0.5.0",
+      "published_at": "2026-12-21",
       "license": "GPL-3.0 (port layer)",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
     },
