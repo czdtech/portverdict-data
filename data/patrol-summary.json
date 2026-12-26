@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-26",
-  "checked_utc": "2026-12-26T13:34:05Z",
+  "checked_utc": "2026-12-26T22:10:38Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -166,7 +166,7 @@
       "latest_tag": "9.3.3",
       "badge": "9.3.3",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "Code: Public Repo (no LICENSE) / Assets: CC BY-NC 4.0",
       "repo_url": "https://github.com/HarbourMasters/Shipwright",
       "verdict_url": "https://portverdict.com/ocarina-of-time-pc-port/"
@@ -333,8 +333,8 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.4.2",
-      "badge": "v0.4.2",
+      "latest_tag": "v0.4.3",
+      "badge": "v0.4.3",
       "published_at": "2026-12-26",
       "pushed_at": "2026-12-26",
       "license": "ISC License",
@@ -1220,7 +1220,7 @@
       "latest_tag": "1.36 / rolling",
       "badge": "1.36 / rolling",
       "published_at": "",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-26",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/ioquake/ioq3",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1254,7 +1254,7 @@
       "latest_tag": "1.38.0",
       "badge": "1.38.0",
       "published_at": "2026-12-15",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-26",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/Novum/vkQuake",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-26",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1900,7 +1900,7 @@
       "latest_tag": "v2.22.4",
       "badge": "v2.22.4",
       "published_at": "2026-10-15",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-26",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1917,7 +1917,7 @@
       "latest_tag": "v0.5.23",
       "badge": "v0.5.23",
       "published_at": "2026-11-26",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/lutris/lutris",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -2257,7 +2257,7 @@
       "latest_tag": "v1.2.44",
       "badge": "v1.2.44",
       "published_at": "2026-12-23",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-26",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2903,7 +2903,7 @@
       "latest_tag": "woof_16.0.0",
       "badge": "woof_16.0.0",
       "published_at": "2026-09-08",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/woof",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -3143,8 +3143,8 @@
     "open-goal/jak-project": {
       "name": "OpenGOAL",
       "status": "active",
-      "latest_tag": "v0.4.2",
-      "badge": "v0.4.2",
+      "latest_tag": "v0.4.3",
+      "badge": "v0.4.3",
       "published_at": "2026-12-26",
       "license": "ISC License",
       "verdict_url": "https://portverdict.com/jak-and-daxter-pc-port/"
