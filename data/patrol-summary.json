@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-26",
-  "checked_utc": "2026-12-26T06:20:29Z",
+  "checked_utc": "2026-12-26T13:34:05Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -234,7 +234,7 @@
       "latest_tag": "1.0.0",
       "badge": "1.0.0",
       "published_at": "2026-12-24",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/sonicdcer/MarioKart64Recomp",
       "verdict_url": "https://portverdict.com/mario-kart-64-pc-port/"
@@ -692,7 +692,7 @@
       "prerelease": false,
       "latest_tag": "v0.13.1",
       "badge": "v0.13.1",
-      "published_at": "2026-12-25",
+      "published_at": "2026-12-26",
       "pushed_at": "2026-12-26",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/rexglue/rexglue-sdk",
@@ -1152,7 +1152,7 @@
       "latest_tag": "16.0",
       "badge": "16.0",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.13",
       "badge": "trx-1.13",
       "published_at": "2026-12-24",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-26",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1305,7 +1305,7 @@
       "latest_tag": "rolling (latest)",
       "badge": "rolling (latest)",
       "published_at": "2019-01-11",
-      "pushed_at": "2026-07-26",
+      "pushed_at": "2026-12-26",
       "license": "BSD-2-Clause",
       "repo_url": "https://github.com/XProger/OpenLara",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1356,7 +1356,7 @@
       "latest_tag": "v4.0.0",
       "badge": "v4.0.0",
       "published_at": "2023-12-28",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-26",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/Keriew/augustus",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1390,7 +1390,7 @@
       "latest_tag": "v1.12.1",
       "badge": "v1.12.1",
       "published_at": "2026-01-08",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/exult/exult",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1509,7 +1509,7 @@
       "latest_tag": "release_26_2_0",
       "badge": "release_26_2_0",
       "published_at": "2026-11-03",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "Volition Non-Commercial + SCP Unlicense",
       "repo_url": "https://github.com/scp-fs2open/fs2open.github.com",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1591,10 +1591,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v5.0.1.ports.8",
-      "badge": "v5.0.1.ports.8",
-      "published_at": "2026-12-17",
-      "pushed_at": "2026-12-17",
+      "latest_tag": "v5.0.1.ports.9",
+      "badge": "v5.0.1.ports.9",
+      "published_at": "2026-12-26",
+      "pushed_at": "2026-12-26",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/linkzenic/2ship2harkinian-Ports",
       "verdict_url": "https://portverdict.com/majoras-mask-pc-port/"
@@ -1815,7 +1815,7 @@
       "latest_tag": "2.7EA",
       "badge": "2.7EA",
       "published_at": "2026-09-14",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-26",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/dragoonDorise/EmuDeck",
       "verdict_url": "https://portverdict.com/steam-deck-ports/"
@@ -2886,7 +2886,7 @@
       "latest_tag": "v0.1.0",
       "badge": "v0.1.0",
       "published_at": "2026-12-20",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "license": "MIT License",
       "repo_url": "https://github.com/exoteric33/ps2-native-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -3334,7 +3334,7 @@
       "status": "active",
       "latest_tag": "v0.13.1",
       "badge": "v0.13.1",
-      "published_at": "2026-12-25",
+      "published_at": "2026-12-26",
       "license": "BSD-3-Clause",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -3809,9 +3809,9 @@
     "linkzenic/2ship2harkinian-Ports": {
       "name": "2 Ship 2 Harkinian (Android)",
       "status": "active",
-      "latest_tag": "v5.0.1.ports.8",
-      "badge": "v5.0.1.ports.8",
-      "published_at": "2026-12-17",
+      "latest_tag": "v5.0.1.ports.9",
+      "badge": "v5.0.1.ports.9",
+      "published_at": "2026-12-26",
       "license": "CC0-1.0",
       "verdict_url": "https://portverdict.com/majoras-mask-pc-port/"
     },
