@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-27",
-  "checked_utc": "2026-12-27T06:08:51Z",
+  "checked_utc": "2026-12-27T13:44:42Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -982,7 +982,7 @@
       "latest_tag": "v0.4.23",
       "badge": "v0.4.23",
       "published_at": "2026-12-25",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1152,7 +1152,7 @@
       "latest_tag": "16.0",
       "badge": "16.0",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1254,7 +1254,7 @@
       "latest_tag": "1.38.0",
       "badge": "1.38.0",
       "published_at": "2026-12-15",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/Novum/vkQuake",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.13",
       "badge": "trx-1.13",
       "published_at": "2026-12-24",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1322,7 +1322,7 @@
       "latest_tag": "v0.70.3",
       "badge": "v0.70.3",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-27",
       "license": "MIT License (LICENSE.txt)",
       "repo_url": "https://github.com/CorsixTH/CorsixTH",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1407,7 +1407,7 @@
       "latest_tag": "v2026.4.0",
       "badge": "v2026.4.0",
       "published_at": "2026-10-11",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/scummvm/scummvm",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.5",
       "badge": "v0.9.5",
       "published_at": "2026-03-23",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1557,8 +1557,8 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v9.3.3-ports.3",
-      "badge": "v9.3.3-ports.3",
+      "latest_tag": "v9.3.3-ports.4",
+      "badge": "v9.3.3-ports.4",
       "published_at": "2026-12-27",
       "pushed_at": "2026-12-27",
       "license": "Code: Public Repo / Upstream Assets: CC BY-NC 4.0",
@@ -1642,10 +1642,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "0.52.0-1",
-      "badge": "0.52.0-1",
-      "published_at": "2026-12-24",
-      "pushed_at": "2026-12-24",
+      "latest_tag": "0.52.0-2",
+      "badge": "0.52.0-2",
+      "published_at": "2026-12-27",
+      "pushed_at": "2026-12-27",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Andiweli/OpenMW-Android",
       "verdict_url": "https://portverdict.com/morrowind-pc-port/"
@@ -1713,7 +1713,7 @@
       "latest_tag": "v4.4.1",
       "badge": "v4.4.1",
       "published_at": "2026-12-25",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "BSL-1.1 (MIT after 1 yr)",
       "repo_url": "https://github.com/QuiverLauncher/quiver-launcher",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1727,9 +1727,9 @@
       "status": "prerelease",
       "archived": false,
       "prerelease": true,
-      "latest_tag": "v0.95.0-beta.2",
-      "badge": "v0.95.0-beta.2 (prerelease)",
-      "published_at": "2026-12-12",
+      "latest_tag": "v0.95.0-beta.3",
+      "badge": "v0.95.0-beta.3 (prerelease)",
+      "published_at": "2026-12-27",
       "pushed_at": "2026-12-27",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/elripalda/RecompLauncher",
@@ -2563,7 +2563,7 @@
       "latest_tag": "v0.9.14",
       "badge": "v0.9.14",
       "published_at": "2026-12-22",
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/patchzyy/Wiicompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -3791,8 +3791,8 @@
     "linkzenic/Shipwright-Ports": {
       "name": "Ship of Harkinian (Android)",
       "status": "active",
-      "latest_tag": "v9.3.3-ports.3",
-      "badge": "v9.3.3-ports.3",
+      "latest_tag": "v9.3.3-ports.4",
+      "badge": "v9.3.3-ports.4",
       "published_at": "2026-12-27",
       "license": "Code: Public Repo / Upstream Assets: CC BY-NC 4.0",
       "verdict_url": "https://portverdict.com/ocarina-of-time-pc-port/"
@@ -3836,9 +3836,9 @@
     "Andiweli/OpenMW-Android": {
       "name": "OpenMW Android (Andiweli / CaveBros)",
       "status": "active",
-      "latest_tag": "0.52.0-1",
-      "badge": "0.52.0-1",
-      "published_at": "2026-12-24",
+      "latest_tag": "0.52.0-2",
+      "badge": "0.52.0-2",
+      "published_at": "2026-12-27",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/morrowind-pc-port/"
     },
@@ -3881,9 +3881,9 @@
     "elripalda/RecompLauncher": {
       "name": "RecompLauncher (Beta)",
       "status": "prerelease",
-      "latest_tag": "v0.95.0-beta.2",
-      "badge": "v0.95.0-beta.2 (prerelease)",
-      "published_at": "2026-12-12",
+      "latest_tag": "v0.95.0-beta.3",
+      "badge": "v0.95.0-beta.3 (prerelease)",
+      "published_at": "2026-12-27",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
     },
