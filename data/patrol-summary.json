@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2026-12-29",
-  "checked_utc": "2026-12-29T07:29:19Z",
+  "checked_utc": "2026-12-29T20:14:29Z",
   "summary": {
     "total_repos": 174,
     "active": 163,
@@ -149,7 +149,7 @@
       "latest_tag": "5.0.1",
       "badge": "5.0.1",
       "published_at": "2026-08-25",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-29",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/2ship2harkinian/2ship2harkinian",
       "verdict_url": "https://portverdict.com/majoras-mask-pc-port/"
@@ -166,7 +166,7 @@
       "latest_tag": "9.3.3",
       "badge": "9.3.3",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "Code: Public Repo (no LICENSE) / Assets: CC BY-NC 4.0",
       "repo_url": "https://github.com/HarbourMasters/Shipwright",
       "verdict_url": "https://portverdict.com/ocarina-of-time-pc-port/"
@@ -285,7 +285,7 @@
       "latest_tag": "1.5.5",
       "badge": "1.5.5",
       "published_at": "2025-10-30",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "Sustainable Use 1.0 (LICENSE.md)",
       "repo_url": "https://github.com/diasurgical/devilutionX",
       "verdict_url": "https://portverdict.com/diablo-1-pc-port/"
@@ -605,9 +605,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.6.2",
-      "badge": "v0.6.2",
-      "published_at": "2026-12-10",
+      "latest_tag": "v0.6.3",
+      "badge": "v0.6.3",
+      "published_at": "2026-12-29",
       "pushed_at": "2026-12-29",
       "license": "MPL-2.0",
       "repo_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
@@ -1135,7 +1135,7 @@
       "latest_tag": "v0.5.8",
       "badge": "v0.5.8",
       "published_at": "2026-12-06",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRCT2/OpenRCT2",
       "verdict_url": "https://portverdict.com/rollercoaster-tycoon-2-pc-port/"
@@ -1152,7 +1152,7 @@
       "latest_tag": "16.0",
       "badge": "16.0",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1169,7 +1169,7 @@
       "latest_tag": "release-20250330",
       "badge": "release-20250330",
       "published_at": "2025-03-30",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-29",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/OpenRA/OpenRA",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1356,7 +1356,7 @@
       "latest_tag": "v4.0.0",
       "badge": "v4.0.0",
       "published_at": "2023-12-28",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/Keriew/augustus",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1373,7 +1373,7 @@
       "latest_tag": "1.8.0",
       "badge": "1.8.0",
       "published_at": "2026-12-24",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/vcmi/vcmi",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1390,7 +1390,7 @@
       "latest_tag": "v1.12.1",
       "badge": "v1.12.1",
       "published_at": "2026-01-08",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/exult/exult",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.6",
       "badge": "v0.9.6",
       "published_at": "2026-12-27",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1509,7 +1509,7 @@
       "latest_tag": "release_26_2_0",
       "badge": "release_26_2_0",
       "published_at": "2026-11-03",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "Volition Non-Commercial + SCP Unlicense",
       "repo_url": "https://github.com/scp-fs2open/fs2open.github.com",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1730,7 +1730,7 @@
       "latest_tag": "v0.95.0-beta.3",
       "badge": "v0.95.0-beta.3 (prerelease)",
       "published_at": "2026-12-27",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/elripalda/RecompLauncher",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -2631,7 +2631,7 @@
       "latest_tag": "v1.2.0",
       "badge": "v1.2.0",
       "published_at": "2026-12-27",
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-29",
       "license": "MIT License",
       "repo_url": "https://github.com/gminustwo/mgs-snakes",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2869,7 +2869,7 @@
       "latest_tag": "v0.5.2",
       "badge": "v0.5.2",
       "published_at": "2026-12-28",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "MIT License",
       "repo_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -2886,7 +2886,7 @@
       "latest_tag": "v0.1.0",
       "badge": "v0.1.0",
       "published_at": "2026-12-20",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "MIT License",
       "repo_url": "https://github.com/exoteric33/ps2-native-recomp",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
@@ -2903,7 +2903,7 @@
       "latest_tag": "woof_16.0.0",
       "badge": "woof_16.0.0",
       "published_at": "2026-09-08",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/woof",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -2937,7 +2937,7 @@
       "latest_tag": "crispy-doom-7.2",
       "badge": "crispy-doom-7.2",
       "published_at": "2026-10-12",
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/fabiangreffrath/crispy-doom",
       "verdict_url": "https://portverdict.com/doom-source-ports/"
@@ -3287,9 +3287,9 @@
     "ZeldaWWHDRecomp/ZeldaWWHDRecomp": {
       "name": "Wind Waker HD Recomp",
       "status": "active",
-      "latest_tag": "v0.6.2",
-      "badge": "v0.6.2",
-      "published_at": "2026-12-10",
+      "latest_tag": "v0.6.3",
+      "badge": "v0.6.3",
+      "published_at": "2026-12-29",
       "license": "MPL-2.0",
       "verdict_url": "https://portverdict.com/wind-waker-pc-port/"
     },
