@@ -4,7 +4,7 @@
   "source": "https://portverdict.com",
   "policy": "Public forge API factual metadata only. Zero ROMs, zero ISOs, zero direct binary mirrors, zero verbatim upstream release notes.",
   "checked_iso": "2027-01-01",
-  "checked_utc": "2027-01-01T07:21:37Z",
+  "checked_utc": "2027-01-01T20:11:09Z",
   "summary": {
     "total_repos": 174,
     "active": 164,
@@ -166,7 +166,7 @@
       "latest_tag": "9.3.3",
       "badge": "9.3.3",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2027-01-01",
       "license": "Code: Public Repo (no LICENSE) / Assets: CC BY-NC 4.0",
       "repo_url": "https://github.com/HarbourMasters/Shipwright",
       "verdict_url": "https://portverdict.com/ocarina-of-time-pc-port/"
@@ -200,7 +200,7 @@
       "latest_tag": "1.2.2",
       "badge": "1.2.2",
       "published_at": "2026-10-30",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/HarbourMasters/Lighthouse",
       "verdict_url": "https://portverdict.com/banjo-kazooie-pc-port/"
@@ -574,7 +574,7 @@
       "latest_tag": "v2.0.4",
       "badge": "v2.0.4",
       "published_at": "2026-12-18",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "CC0-1.0",
       "repo_url": "https://github.com/TwilitRealm/dusklight",
       "verdict_url": "https://portverdict.com/twilight-princess-pc-port/"
@@ -693,7 +693,7 @@
       "latest_tag": "v0.13.1",
       "badge": "v0.13.1",
       "published_at": "2026-12-26",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "BSD-3-Clause",
       "repo_url": "https://github.com/rexglue/rexglue-sdk",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -863,7 +863,7 @@
       "latest_tag": "v0.1.11",
       "badge": "v0.1.11 (prerelease)",
       "published_at": "2026-12-31",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/portingpete/The-Darkness-Recomp",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -962,10 +962,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.11.0",
-      "badge": "v0.11.0",
-      "published_at": "2026-12-30",
-      "pushed_at": "2026-12-30",
+      "latest_tag": "v0.11.1",
+      "badge": "v0.11.1",
+      "published_at": "2027-01-01",
+      "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/PaulCombal/mw2-recompiled",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
@@ -1152,7 +1152,7 @@
       "latest_tag": "16.0",
       "badge": "16.0",
       "published_at": "2026-12-19",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "GPL-2.0 (COPYING.md)",
       "repo_url": "https://github.com/OpenTTD/OpenTTD",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1288,7 +1288,7 @@
       "latest_tag": "trx-1.13",
       "badge": "trx-1.13",
       "published_at": "2026-12-24",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/LostArtefacts/TRX",
       "verdict_url": "https://portverdict.com/tomb-raider-pc-port/"
@@ -1322,7 +1322,7 @@
       "latest_tag": "v0.70.3",
       "badge": "v0.70.3",
       "published_at": "2026-11-22",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "MIT License (LICENSE.txt)",
       "repo_url": "https://github.com/CorsixTH/CorsixTH",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1339,7 +1339,7 @@
       "latest_tag": "v1.8.0",
       "badge": "v1.8.0",
       "published_at": "2025-07-31",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2027-01-01",
       "license": "AGPL-3.0",
       "repo_url": "https://github.com/bvschaik/julius",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1373,7 +1373,7 @@
       "latest_tag": "1.8.1",
       "badge": "1.8.1",
       "published_at": "2026-12-31",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/vcmi/vcmi",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1390,7 +1390,7 @@
       "latest_tag": "v1.12.1",
       "badge": "v1.12.1",
       "published_at": "2026-01-08",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/exult/exult",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1492,7 +1492,7 @@
       "latest_tag": "v0.9.6",
       "badge": "v0.9.6",
       "published_at": "2026-12-27",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "GPL-2.0",
       "repo_url": "https://github.com/gemrb/gemrb",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1526,7 +1526,7 @@
       "latest_tag": "v0.22.1",
       "badge": "v0.22.1",
       "published_at": "2025-10-05",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "SFI-SCLA + Public Domain (README.md)",
       "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
       "verdict_url": "https://portverdict.com/classic-pc-ports/"
@@ -1611,7 +1611,7 @@
       "latest_tag": "Av1.5.1",
       "badge": "Av1.5.1",
       "published_at": "2026-06-01",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "No License (Public Repo)",
       "repo_url": "https://github.com/ManIsCat2/sm64coopdx",
       "verdict_url": "https://portverdict.com/sm64coopdx/"
@@ -1747,7 +1747,7 @@
       "latest_tag": "v0.38.1",
       "badge": "v0.38.1",
       "published_at": "2026-12-23",
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/TanookiStudios/decomp-buddy",
       "verdict_url": "https://portverdict.com/pc-port-launchers/"
@@ -1999,8 +1999,8 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v0.1.0-alpha.6",
-      "badge": "v0.1.0-alpha.6",
+      "latest_tag": "v0.1.0-alpha.6.1",
+      "badge": "v0.1.0-alpha.6.1",
       "published_at": "2027-01-01",
       "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
@@ -2237,9 +2237,9 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.6.10",
-      "badge": "v1.6.10",
-      "published_at": "2026-12-31",
+      "latest_tag": "v1.7.0",
+      "badge": "v1.7.0",
+      "published_at": "2027-01-01",
       "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
@@ -2563,7 +2563,7 @@
       "latest_tag": "v0.9.15",
       "badge": "v0.9.15",
       "published_at": "2026-12-27",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "GPL-3.0",
       "repo_url": "https://github.com/patchzyy/Wiicompiled",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2645,10 +2645,10 @@
       "status": "active",
       "archived": false,
       "prerelease": false,
-      "latest_tag": "v1.7.0",
-      "badge": "v1.7.0",
-      "published_at": "2026-12-24",
-      "pushed_at": "2026-12-24",
+      "latest_tag": "v1.7.1",
+      "badge": "v1.7.1",
+      "published_at": "2027-01-01",
+      "pushed_at": "2027-01-01",
       "license": "MIT License",
       "repo_url": "https://github.com/gminustwo/red_two",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
@@ -2852,7 +2852,7 @@
       "latest_tag": "1.7.0",
       "badge": "1.7.0",
       "published_at": "2026-12-17",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
       "license": "MIT License",
       "repo_url": "https://github.com/himdo/Fable-2-Recomp",
       "verdict_url": "https://portverdict.com/fable-2-pc-port/"
@@ -3476,9 +3476,9 @@
     "PaulCombal/mw2-recompiled": {
       "name": "MW2 Recompiled",
       "status": "active",
-      "latest_tag": "v0.11.0",
-      "badge": "v0.11.0",
-      "published_at": "2026-12-30",
+      "latest_tag": "v0.11.1",
+      "badge": "v0.11.1",
+      "published_at": "2027-01-01",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/xbox-360-recompiled/"
     },
@@ -4025,8 +4025,8 @@
     "some-scurvy-dog/banjo-tooie-scurvy-dog-port": {
       "name": "Banjo-Tooie: Scurvy Dog Port",
       "status": "active",
-      "latest_tag": "v0.1.0-alpha.6",
-      "badge": "v0.1.0-alpha.6",
+      "latest_tag": "v0.1.0-alpha.6.1",
+      "badge": "v0.1.0-alpha.6.1",
       "published_at": "2027-01-01",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/banjo-tooie-pc-port/"
@@ -4151,9 +4151,9 @@
     "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck": {
       "name": "TimeSplitters 2: Crystal Cut",
       "status": "active",
-      "latest_tag": "v1.6.10",
-      "badge": "v1.6.10",
-      "published_at": "2026-12-31",
+      "latest_tag": "v1.7.0",
+      "badge": "v1.7.0",
+      "published_at": "2027-01-01",
       "license": "GPL-3.0",
       "verdict_url": "https://portverdict.com/ps2-recompiled/"
     },
@@ -4367,9 +4367,9 @@
     "gminustwo/red_two": {
       "name": "Red Two",
       "status": "active",
-      "latest_tag": "v1.7.0",
-      "badge": "v1.7.0",
-      "published_at": "2026-12-24",
+      "latest_tag": "v1.7.1",
+      "badge": "v1.7.1",
+      "published_at": "2027-01-01",
       "license": "MIT License",
       "verdict_url": "https://portverdict.com/gamecube-recompiled/"
     },
